@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0">
+<title>30 Day Ultimate Snatched Waist System</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--a:#D4607A;--a2:#F0A0B8;--bg:#FDF5F7;--sur:#FFF;--card:#FFEEF3;--tx:#3A1020;--mu:#9E5268;--br:#F5C0CF;--gr:linear-gradient(135deg,#D4607A,#F0A0B8);--df:'Cormorant Garamond',serif;--db:'Jost',sans-serif;--sc:'Great Vibes',cursive}
+body{font-family:var(--db);background:var(--bg);color:var(--tx);min-height:100vh;overflow-x:hidden}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes shimmer{0%{opacity:.6}50%{opacity:1}100%{opacity:.6}}
+.fade{animation:fadeUp .4s ease forwards}.float{animation:float 3s ease-in-out infinite}
+::-webkit-scrollbar{width:4px}::-webkit-scrollbar-thumb{border-radius:10px;background:rgba(150,150,150,.2)}
+button:active{transform:scale(.97)}
+#amb{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:0;transition:opacity .5s}
+#amb.on{opacity:1}
+/* ONBOARDING */
+#ob{position:fixed;inset:0;background:var(--gr);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:9999;padding:22px;text-align:center;overflow-y:auto}
+.ob-logo{font-family:var(--sc);font-size:2.6rem;color:white;margin-bottom:2px}
+.ob-sub{color:rgba(255,255,255,.8);font-size:.72rem;margin-bottom:20px;letter-spacing:.12em;text-transform:uppercase}
+.ob-dots{display:flex;gap:6px;justify-content:center;margin-bottom:18px}
+.ob-dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.35);transition:all .3s}
+.ob-dot.act{background:white;width:20px;border-radius:4px}
+.ob-card{background:rgba(255,255,255,.15);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.3);border-radius:22px;padding:22px 18px;width:100%;max-width:420px;margin-bottom:13px}
+.ob-step{display:none}.ob-step.act{display:block;animation:fadeUp .4s ease}
+.ob-q{font-family:var(--df);font-size:1rem;color:white;margin-bottom:13px;line-height:1.6;font-style:italic}
+.ob-opts{display:flex;flex-direction:column;gap:7px}
+.ob-opt{background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.3);border-radius:50px;padding:10px 15px;color:white;font-family:var(--db);font-size:.82rem;cursor:pointer;transition:all .3s;text-align:left}
+.ob-opt.sel{background:rgba(255,255,255,.38);border-color:white;font-weight:700}
+.ob-inp{width:100%;background:rgba(255,255,255,.2);border:2px solid rgba(255,255,255,.4);border-radius:12px;padding:11px 13px;color:white;font-family:var(--df);font-size:1rem;outline:none;margin-bottom:10px;font-style:italic}
+.ob-inp::placeholder{color:rgba(255,255,255,.6)}
+.ob-inp2{width:100%;background:rgba(255,255,255,.2);border:2px solid rgba(255,255,255,.4);border-radius:12px;padding:11px 13px;color:white;font-family:var(--db);font-size:.85rem;outline:none;margin-bottom:8px}
+.ob-inp2::placeholder{color:rgba(255,255,255,.6)}
+.ob-btn{background:white;border:none;border-radius:50px;padding:12px 24px;font-family:var(--db);font-weight:700;font-size:.88rem;cursor:pointer;color:var(--a);width:100%;margin-top:10px;transition:all .3s;letter-spacing:.05em}
+.ob-btn:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,.15)}
+/* HEADER */
+#hdr{background:var(--gr);padding:11px 12px 0;position:sticky;top:0;z-index:100;box-shadow:0 4px 18px rgba(0,0,0,.14);display:none}
+.hdr-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px;max-width:640px;margin-left:auto;margin-right:auto}
+.app-name{font-family:var(--sc);font-size:1.45rem;color:white;line-height:1}
+.app-name small{font-size:.58rem;display:block;opacity:.8;font-family:var(--db);letter-spacing:.08em}
+.hdr-r{display:flex;gap:6px;align-items:center}
+.streak-b{background:rgba(255,255,255,.22);border-radius:50px;padding:4px 10px;color:white;font-size:.7rem;font-weight:700}
+.th-btn{background:rgba(255,255,255,.22);border:none;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:.88rem;color:white;display:flex;align-items:center;justify-content:center}
+.nav-sc{display:flex;gap:4px;overflow-x:auto;padding-bottom:10px;max-width:640px;margin:0 auto}
+.nav-sc::-webkit-scrollbar{display:none}
+.nb{padding:6px 12px;border-radius:50px;font-size:.67rem;font-weight:700;cursor:pointer;border:none;white-space:nowrap;font-family:var(--db);flex-shrink:0;transition:all .3s;letter-spacing:.04em}
+.nb.act{background:white;color:var(--a)}.nb:not(.act){background:rgba(255,255,255,.2);color:white}
+/* PANELS */
+.panel{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:200;align-items:flex-end}
+.panel.open{display:flex}
+.panel-in{background:var(--sur);border-radius:22px 22px 0 0;padding:20px 15px;width:100%;max-height:60vh;overflow-y:auto}
+.th-grid{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin-top:10px}
+.th-chip{padding:7px 14px;border-radius:50px;font-size:.73rem;font-weight:700;cursor:pointer;border:2px solid var(--br);background:var(--card);color:var(--tx);font-family:var(--db);transition:all .3s}
+.th-chip.act{background:var(--a);color:white;border-color:var(--a)}
+.ef-grid{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.ef-chip{padding:9px 18px;border-radius:50px;font-size:.78rem;font-weight:700;cursor:pointer;border:2px solid var(--br);background:var(--card);color:var(--tx);font-family:var(--db);transition:all .3s}
+.ef-chip.act{background:var(--a);color:white;border-color:var(--a)}
+/* CONTENT */
+#cnt{max-width:640px;margin:0 auto;padding:13px 11px 110px;display:none;position:relative;z-index:1}
+.sec{display:none}.sec.act{display:block;animation:fadeUp .35s ease forwards}
+/* CARDS */
+.c{background:var(--card);border-radius:18px;padding:15px 13px;margin-bottom:11px;border:2px solid var(--br);box-shadow:0 4px 12px rgba(0,0,0,.04)}
+.ca{background:var(--gr);border-radius:18px;padding:16px 14px;margin-bottom:11px;box-shadow:0 6px 20px rgba(0,0,0,.11)}
+.ch{background:var(--sur);border-radius:18px;padding:15px 13px;margin-bottom:11px;border:2px solid var(--a)}
+.st{font-family:var(--df);font-size:1.05rem;color:var(--a);margin-bottom:9px;font-weight:700}
+.pt{font-family:var(--sc);font-size:1.8rem;color:var(--a);text-align:center;margin-bottom:3px}
+.ps{text-align:center;color:var(--mu);font-size:.77rem;margin-bottom:13px}
+/* BUTTONS */
+.btn{border-radius:50px;padding:10px 20px;font-weight:700;cursor:pointer;border:none;background:var(--gr);color:white;font-family:var(--db);font-size:.84rem;transition:all .3s;letter-spacing:.04em}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.05)}
+.btn-o{background:var(--sur);border:2px solid var(--a);color:var(--a)}
+.btn-s{padding:7px 14px;font-size:.77rem}
+.btn-f{width:100%;margin-top:6px}
+.btn-yt{background:linear-gradient(135deg,#FF0000,#CC0000);border:none;border-radius:50px;padding:11px 20px;color:white;font-family:var(--db);font-size:.84rem;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:10px;transition:all .3s}
+.btn-yt:hover{transform:translateY(-1px);filter:brightness(1.1)}
+/* INPUTS */
+.inp{width:100%;padding:10px 11px;border-radius:11px;border:2px solid var(--br);background:var(--sur);color:var(--tx);font-family:var(--db);font-size:.84rem;outline:none;transition:border .3s}
+.inp:focus{border-color:var(--a)}
+.lbl{font-size:.73rem;color:var(--mu);display:block;margin-bottom:4px;font-weight:500}
+.sel-inp{width:100%;padding:10px 11px;border-radius:11px;border:2px solid var(--br);background:var(--sur);color:var(--tx);font-family:var(--db);font-size:.84rem;outline:none;appearance:none}
+.sel-inp:focus{border-color:var(--a)}
+/* PROGRESS */
+.pb{height:7px;border-radius:50px;background:var(--br);overflow:hidden;margin:5px 0}
+.pf{height:100%;border-radius:50px;background:var(--gr);transition:width 1s ease}
+/* GRIDS */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sb{background:var(--sur);border:2px solid var(--br);border-radius:14px;padding:12px;text-align:center}
+.sv{font-family:var(--df);font-size:1.25rem;font-weight:700;color:var(--a)}
+.sl{font-size:.65rem;color:var(--mu);margin-top:2px}
+/* DAY GRID */
+.day-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:11px}
+.dc{aspect-ratio:1;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.7rem;font-weight:700;border:2px solid var(--br);background:var(--sur);cursor:pointer;transition:all .3s;gap:2px}
+.dc:hover{border-color:var(--a);background:var(--card)}
+.dc.act{background:var(--a);border-color:var(--a);color:white}
+.dc.done{background:var(--card);border-color:var(--a)}
+.dc .dnum{font-family:var(--df);font-size:.95rem}
+.dc .dck{font-size:.6rem;color:var(--a)}.dc.act .dck,.dc.act .dnum{color:white}
+.week-banner{background:rgba(212,96,122,.08);border:1px solid var(--br);border-radius:11px;padding:8px 11px;margin-bottom:9px;font-size:.72rem;color:var(--mu);font-weight:700;text-align:center;letter-spacing:.06em;text-transform:uppercase}
+/* WORKOUT */
+.ex-item{display:flex;align-items:flex-start;gap:11px;padding:11px 0;border-bottom:1px solid var(--br)}
+.ex-item:last-child{border-bottom:none}
+.ex-chk{width:26px;height:26px;border-radius:50%;border:2px solid var(--br);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s;flex-shrink:0;font-size:.75rem;margin-top:2px}
+.ex-chk.on{background:var(--a);border-color:var(--a);color:white}
+.ex-name{font-weight:600;font-size:.84rem;color:var(--tx)}
+.ex-det{font-size:.72rem;color:var(--mu);margin-top:2px;line-height:1.5}
+.mo-card{background:linear-gradient(135deg,rgba(212,96,122,.12),rgba(240,160,184,.12));border:2px solid var(--br);border-left:4px solid var(--a);border-radius:14px;padding:13px;margin-bottom:11px}
+.mo-label{font-size:.6rem;font-weight:700;color:var(--a);text-transform:uppercase;letter-spacing:.12em;margin-bottom:5px}
+.mo-text{font-family:var(--df);font-size:1rem;font-style:italic;color:var(--tx);line-height:1.6}
+/* WATER */
+.water-wrap{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:6px 0}
+.wdrop{width:48px;height:48px;border-radius:50%;border:2px solid var(--br);background:transparent;cursor:pointer;font-size:1.2rem;display:flex;align-items:center;justify-content:center;transition:all .3s}
+.wdrop.full{background:linear-gradient(135deg,#7EC8E3,#4BAFC9);border-color:#4BAFC9}
+/* SLEEP */
+.sleep-row{display:flex;gap:10px;justify-content:center;padding:8px 0}
+.ss{font-size:1.8rem;cursor:pointer;filter:grayscale(1);transition:all .2s}
+.ss.on{filter:grayscale(0);transform:scale(1.1)}
+/* COUNTER */
+.ctr{display:flex;align-items:center;gap:12px}
+.cb{width:32px;height:32px;border-radius:50%;border:2px solid var(--br);background:var(--sur);font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--a);font-weight:700;transition:all .2s}
+.cb:hover{background:var(--a);color:white;border-color:var(--a)}
+.cn{font-family:var(--df);font-size:1.3rem;font-weight:700;color:var(--tx);min-width:30px;text-align:center}
+/* AFFIRMATIONS */
+.aff-c{background:var(--gr);border-radius:18px;padding:22px 16px;text-align:center;margin-bottom:11px;cursor:pointer;transition:transform .2s;user-select:none}
+.aff-c:active{transform:scale(.98)}
+.aff-t{font-family:var(--df);font-size:1.05rem;color:white;line-height:1.7;font-style:italic}
+.aff-item{display:flex;align-items:flex-start;gap:10px;padding:11px 0;border-bottom:1px solid var(--br)}
+.aff-item:last-child{border-bottom:none}
+.aff-fav{font-size:1.1rem;cursor:pointer;flex-shrink:0;margin-top:2px;transition:transform .2s}
+.aff-fav:active{transform:scale(1.3)}
+.aff-txt{font-family:var(--df);font-size:.93rem;font-style:italic;color:var(--tx);line-height:1.6;flex:1}
+/* MEAL PLAN */
+.meal-day-wrap{margin-bottom:13px}
+.meal-day-hd{font-family:var(--df);font-size:1rem;color:var(--a);font-weight:700;margin-bottom:8px}
+.meal-block{background:var(--sur);border-radius:12px;padding:11px;margin-bottom:6px;border:1px solid var(--br)}
+.meal-tag{font-size:.6rem;font-weight:700;color:var(--a);text-transform:uppercase;letter-spacing:.1em;margin-bottom:5px}
+.meal-editable{font-size:.82rem;color:var(--tx);line-height:1.6;border:none;background:transparent;width:100%;outline:none;font-family:var(--db);resize:none;min-height:36px}
+/* PLANNER */
+.plan-day{background:var(--sur);border:2px solid var(--br);border-radius:14px;padding:13px;margin-bottom:9px}
+.plan-day-hd{font-weight:700;font-size:.84rem;color:var(--tx);margin-bottom:10px}
+.plan-row{display:flex;gap:8px;align-items:center;margin-bottom:7px}
+.plan-lbl{font-size:.65rem;font-weight:700;color:var(--a);text-transform:uppercase;min-width:60px}
+.plan-inp{flex:1;padding:7px 10px;border:1.5px solid var(--br);border-radius:8px;font-family:var(--db);font-size:.8rem;color:var(--tx);background:var(--bg);outline:none}
+.plan-inp:focus{border-color:var(--a)}
+/* GROCERY */
+.groc-cat{font-size:.62rem;font-weight:700;color:var(--a);text-transform:uppercase;letter-spacing:.12em;margin:13px 0 7px;padding-bottom:5px;border-bottom:1px solid var(--br)}
+.groc-item{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--br);cursor:pointer}
+.groc-item:last-child{border-bottom:none}
+.gchk{width:20px;height:20px;border-radius:6px;border:2px solid var(--br);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s;font-size:.72rem}
+.gchk.on{background:var(--a);border-color:var(--a);color:white}
+.gnm{font-size:.83rem;color:var(--tx);transition:all .2s}
+.gnm.done{text-decoration:line-through;color:var(--mu)}
+/* WAIST */
+.waist-big{font-family:var(--sc);font-size:3.5rem;color:var(--a);text-align:center;line-height:1}
+.waist-unit{font-size:1rem;color:var(--mu)}
+.waist-diff{font-size:.8rem;color:#6BAF6B;font-weight:700;text-align:center;margin-top:4px}
+.waist-log-item{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;background:var(--bg);border-radius:10px;margin-bottom:5px;font-size:.8rem}
+.wli-day{font-weight:700;color:var(--tx)}
+.wli-val{color:var(--a);font-weight:700;font-family:var(--df);font-size:.95rem}
+/* PHOTO */
+.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.photo-slot{aspect-ratio:3/4;border-radius:16px;border:2px dashed var(--br);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;overflow:hidden;position:relative;background:var(--bg);transition:all .2s}
+.photo-slot:hover{border-color:var(--a)}
+.photo-slot img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.photo-slot-lbl{font-size:.65rem;font-weight:700;color:var(--mu);text-transform:uppercase;letter-spacing:.05em;margin-top:6px;position:relative;z-index:1}
+.photo-slot-ico{font-size:1.6rem;position:relative;z-index:1}
+/* HISTORY */
+.hist-item{background:var(--sur);border:2px solid var(--br);border-radius:12px;padding:12px 13px;margin-bottom:7px}
+.hist-date{font-size:.63rem;color:var(--mu);font-weight:600;margin-bottom:3px}
+.hist-title{font-size:.84rem;font-weight:700;color:var(--tx);margin-bottom:2px}
+.hist-val{font-family:var(--df);font-size:.95rem;font-style:italic;color:var(--a)}
+/* SUB NAV */
+.snav{display:flex;gap:5px;margin-bottom:11px;overflow-x:auto}
+.snav::-webkit-scrollbar{display:none}
+.stab{padding:6px 13px;border-radius:50px;font-size:.72rem;font-weight:700;cursor:pointer;border:2px solid var(--br);background:var(--sur);color:var(--tx);white-space:nowrap;font-family:var(--db);transition:all .3s;flex-shrink:0}
+.stab.act{background:var(--a);color:white;border-color:var(--a)}
+/* TOAST */
+#toast{position:fixed;bottom:83px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--a);color:white;padding:8px 20px;border-radius:50px;font-size:.76rem;font-weight:700;opacity:0;transition:all .4s;z-index:9999;white-space:nowrap;pointer-events:none}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+p{font-size:.8rem;line-height:1.7;color:var(--tx)}
+.fxb{display:flex;justify-content:space-between;align-items:center}
+.mt8{margin-top:8px}.mt12{margin-top:12px}.mb8{margin-bottom:8px}.mb12{margin-bottom:12px}
+.credit{text-align:center;padding:15px;font-size:.67rem;color:var(--mu);border-top:1px solid var(--br);margin-top:15px}
+#photo-in-1,#photo-in-2,#photo-in-3,#photo-in-4{display:none}
+</style>
+</head>
+<body>
+<canvas id="amb"></canvas>
+<div id="toast"></div>
+
+<!-- THEME PANEL -->
+<div class="panel" id="thp" onclick="if(event.target===this)this.classList.remove('open')">
+  <div class="panel-in">
+    <div style="font-family:var(--sc);font-size:1.4rem;color:var(--a);text-align:center">Choose Your Vibe ✨</div>
+    <div class="th-grid" id="thgrid"></div>
+  </div>
+</div>
+
+<!-- EFFECTS PANEL -->
+<div class="panel" id="efp" onclick="if(event.target===this)this.classList.remove('open')">
+  <div class="panel-in">
+    <div style="font-family:var(--sc);font-size:1.4rem;color:var(--a);text-align:center">Add Some Magic</div>
+    <div class="ef-grid">
+      <div class="ef-chip" onclick="setEffect('sparkles',this)">✨ Sparkles</div>
+      <div class="ef-chip" onclick="setEffect('butterflies',this)">🦋 Butterflies</div>
+      <div class="ef-chip" onclick="setEffect('water',this)">💧 Water</div>
+      <div class="ef-chip" onclick="setEffect('none',this)">✕ Turn Off</div>
+    </div>
+  </div>
+</div>
+
+<!-- ONBOARDING -->
+<div id="ob">
+  <div class="ob-logo float">Snatched Waist</div>
+  <div class="ob-sub">30 Day Ultimate System</div>
+  <div class="ob-dots">
+    <div class="ob-dot act" id="od0"></div>
+    <div class="ob-dot" id="od1"></div>
+    <div class="ob-dot" id="od2"></div>
+    <div class="ob-dot" id="od3"></div>
+  </div>
+  <div class="ob-card ob-step act" id="os0">
+    <div class="ob-q">Welcome, beautiful. What shall we call you?</div>
+    <input class="ob-inp" id="ob-name" placeholder="Your first name..." maxlength="22">
+    <button class="ob-btn" onclick="obNext(1)">Next →</button>
+  </div>
+  <div class="ob-card ob-step" id="os1">
+    <div class="ob-q">Tell me your starting point.</div>
+    <input class="ob-inp2" id="ob-start" type="number" placeholder="Current waist size (inches)">
+    <input class="ob-inp2" id="ob-goal" type="number" placeholder="Goal waist size (inches)">
+    <button class="ob-btn" onclick="obNext(2)">Next →</button>
+  </div>
+  <div class="ob-card ob-step" id="os2">
+    <div class="ob-q">What do you love to eat?</div>
+    <div style="color:rgba(255,255,255,.75);font-size:.75rem;margin-bottom:10px;line-height:1.5">You do not have to give up anything. This app works with your life — not against it.</div>
+    <input class="ob-inp2" id="ob-foods" placeholder="Your favourite foods (rice, pasta, anything!)">
+    <select class="ob-inp2" id="ob-fit">
+      <option value="">Your fitness level</option>
+      <option value="beginner">Beginner — just getting started</option>
+      <option value="intermediate">Intermediate — I work out sometimes</option>
+      <option value="active">Active — I move regularly</option>
+    </select>
+    <button class="ob-btn" onclick="obNext(3)">Next →</button>
+  </div>
+  <div class="ob-card ob-step" id="os3">
+    <div class="ob-q">Pick your color vibe.</div>
+    <div class="ob-opts">
+      <div class="ob-opt" onclick="obsel(this);applyTheme('blushPink')">Blush Pink — sweet and dreamy</div>
+      <div class="ob-opt" onclick="obsel(this);applyTheme('warmRose')">Warm Rose — soft and feminine</div>
+      <div class="ob-opt" onclick="obsel(this);applyTheme('lavender')">Lavender — spiritual and calm</div>
+      <div class="ob-opt" onclick="obsel(this);applyTheme('icyBlue')">Icy Blue — cool and elevated</div>
+      <div class="ob-opt" onclick="obsel(this);applyTheme('midnight')">Midnight Rose — bold and powerful</div>
+    </div>
+    <button class="ob-btn" onclick="finishOb()">Start My 30 Days ✨</button>
+  </div>
+</div>
+
+<!-- HEADER -->
+<div id="hdr">
+  <div class="hdr-top">
+    <div class="app-name">Snatched Waist<small id="hnm"></small></div>
+    <div class="hdr-r">
+      <div class="streak-b" id="strkb">🔥 0 days</div>
+      <button class="th-btn" onclick="document.getElementById('thp').classList.add('open')">🎨</button>
+      <button class="th-btn" onclick="document.getElementById('efp').classList.add('open')">✨</button>
+    </div>
+  </div>
+  <div class="nav-sc">
+    <button class="nb act" onclick="showSec('home',this)">🏠 Home</button>
+    <button class="nb" onclick="showSec('setup',this)">⚙️ My Setup</button>
+    <button class="nb" onclick="showSec('workout',this)">💪 Workouts</button>
+    <button class="nb" onclick="showSec('meals',this)">🥗 Meal Plans</button>
+    <button class="nb" onclick="showSec('planner',this)">📋 My Planner</button>
+    <button class="nb" onclick="showSec('grocery',this)">🛒 Grocery</button>
+    <button class="nb" onclick="showSec('trackers',this)">💧 Trackers</button>
+    <button class="nb" onclick="showSec('waist',this)">📏 Waist Log</button>
+    <button class="nb" onclick="showSec('progress',this)">📸 Progress</button>
+    <button class="nb" onclick="showSec('affirmations',this)">🌸 Affirmations</button>
+    <button class="nb" onclick="showSec('history',this)">📋 History</button>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<div id="cnt">
+
+<!-- HOME -->
+<div class="sec act" id="sec-home">
+  <div class="ca">
+    <div style="color:white;text-align:center">
+      <div style="font-size:1.8rem;margin-bottom:5px" class="float">🌸</div>
+      <div style="font-family:var(--sc);font-size:1.6rem;margin-bottom:5px">Good day, <span id="hmn">Beautiful</span></div>
+      <div id="hma" style="opacity:.9;font-size:.82rem;line-height:1.6;font-style:italic;font-family:var(--df)"></div>
+    </div>
+  </div>
+  <div class="mo-card">
+    <div class="mo-label">Today's Motivation 💪</div>
+    <div class="mo-text" id="home-mo"></div>
+  </div>
+  <div class="aff-c" onclick="cycleAff()">
+    <div style="font-size:.6rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:7px">Today's Affirmation · Tap to refresh 💫</div>
+    <div class="aff-t" id="home-aff"></div>
+  </div>
+  <div class="c">
+    <div class="fxb mb8"><div class="st" style="margin-bottom:0">Your 30-Day Journey</div><div style="font-weight:700;color:var(--a);font-family:var(--df)" id="prog-pct">0%</div></div>
+    <div class="pb"><div class="pf" id="prog-bar" style="width:0%"></div></div>
+    <div style="font-size:.72rem;color:var(--mu);margin-top:4px" id="prog-lbl">Begin your 30-day journey.</div>
+  </div>
+  <div class="g2">
+    <div class="sb"><div style="font-size:1.2rem">📅</div><div class="sv" id="home-day">Day 0</div><div class="sl">Current Day</div></div>
+    <div class="sb"><div style="font-size:1.2rem">🔥</div><div class="sv" id="home-streak">0</div><div class="sl">Day Streak</div></div>
+    <div class="sb"><div style="font-size:1.2rem">📏</div><div class="sv" id="home-waist">--</div><div class="sl">Latest Waist</div></div>
+    <div class="sb"><div style="font-size:1.2rem">🎯</div><div class="sv" id="home-goal">--</div><div class="sl">Waist Goal</div></div>
+  </div>
+  <div class="c mt8">
+    <div class="st">Quick Actions</div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      <button class="btn btn-s" onclick="showSec('workout',null)">💪 Today's Workout</button>
+      <button class="btn btn-s btn-o" onclick="showSec('trackers',null)">💧 Log Water</button>
+      <button class="btn btn-s btn-o" onclick="showSec('waist',null)">📏 Log Waist</button>
+      <button class="btn btn-s btn-o" onclick="showSec('affirmations',null)">🌸 Affirmations</button>
+    </div>
+  </div>
+  <div class="credit">© CatFav · Catrin Favour · All rights reserved</div>
+</div>
+
+<!-- MY SETUP -->
+<div class="sec" id="sec-setup">
+  <div class="pt">My Setup</div>
+  <div class="ps">This app is built around you.</div>
+  <div class="c">
+    <div class="st">My Profile</div>
+    <label class="lbl">Name</label>
+    <input class="inp mb8" id="s-name" placeholder="Your name">
+    <label class="lbl">Starting waist (inches)</label>
+    <input class="inp mb8" id="s-start" type="number" placeholder="e.g. 32">
+    <label class="lbl">Goal waist (inches)</label>
+    <input class="inp mb8" id="s-goal" type="number" placeholder="e.g. 27">
+    <label class="lbl">Favourite foods — eat what you love</label>
+    <input class="inp mb8" id="s-foods" placeholder="rice, pasta, chocolate, anything...">
+    <label class="lbl">Fitness level</label>
+    <select class="sel-inp mb8" id="s-fit">
+      <option value="beginner">Beginner</option>
+      <option value="intermediate">Intermediate</option>
+      <option value="active">Active</option>
+    </select>
+    <button class="btn btn-f" onclick="saveSetup()">Save My Setup ✨</button>
+  </div>
+  <div class="c">
+    <div class="st">Color Theme</div>
+    <div class="th-grid" id="setup-th"></div>
+  </div>
+  <div class="credit">© CatFav · Catrin Favour · All rights reserved</div>
+</div>
+
+<!-- WORKOUTS -->
+<div class="sec" id="sec-workout">
+  <div class="pt">Daily Workouts</div>
+  <div class="ps">Show up every day. Your body is listening.</div>
+  <div class="c">
+    <div class="fxb mb8"><div class="st" style="margin-bottom:0">30-Day Program</div><div style="font-size:.72rem;color:var(--mu)" id="wo-lbl">0 of 30 done</div></div>
+    <div class="pb"><div class="pf" id="wo-bar" style="width:0%"></div></div>
+  </div>
+  <div class="week-banner">Week 1 · Foundation — Building the Base</div>
+  <div class="day-grid" id="wk1"></div>
+  <div class="week-banner">Week 2 · Build — Adding Pilates and Core</div>
+  <div class="day-grid" id="wk2"></div>
+  <div class="week-banner">Week 3 · Deep Core — Longer Holds, More Burn</div>
+  <div class="day-grid" id="wk3"></div>
+  <div class="week-banner">Week 4 · Intensity — Full Pilates and Deep Core Circuits</div>
+  <div class="day-grid" id="wk4"></div>
+  <div class="week-banner">Final Days · Victory Lap</div>
+  <div class="day-grid" id="wk5"></div>
+  <div id="wo-detail"></div>
+  <div class="credit">© CatFav · Catrin Favour · All rights reserved</div>
+</div>
+
+<!-- MEAL PLANS -->
+<div class="sec" id="sec-meals">
+  <div class="pt">30-Day Meal Plans</div>
+  <div class="ps">Tap any meal to edit it to your own.</div>
+  <div class="ch">
+    <div style="font-size:.65rem;font-weight:700;color:var(--a);text-transform:uppercase;letter-spacing:.1em;margin-bottom:5px">Remember this always</div>
+    <div style="font-family:var(--df);font-size:.93rem;font-style:italic;color:var(--tx);line-height:1.6">You do not have to cut out carbs, sugar or anything you love. These meals reduce bloat and inflammation — not your joy.</div>
+  </div>
+  <div class="snav" id="meal-week-tabs"></div>
+  <div id="meal-content"></div>
+  <div class="credit">© CatFav · Catrin Favour · All rights reserved</div>
+</div>
+
+<!-- MY PLANNER -->
+<div class="sec" id="sec-planner">
+  <div class="pt">My Meal Planner</div>
+  <div class="ps">Plan your week your way. Reuse it every week forever.</div>
+  <div id="planner-content"></div>
+  <button class="btn btn-f" onclick="savePlanner()">Save My Meal Plan ✨</button>
+  <div class="credit">© CatFav · Catrin Favour · All rights reserved</div>
+</div>
+
+<!-- GROCERY -->
+<div class="sec" id="sec-grocery">
+  <div class="pt">Grocery List</div>
+  <div class="ps">Shop smart. Fuel your glow up.</div>
+  <div style="text-align:right;margin-bottom:8px"><button class="btn btn-o btn-s" onclick="resetGrocery()">Reset ↺</button></div>
+  <div id="groc-content"></div>
+  <div class="credit">© CatFav · Catrin Favour · All rights reserved</div>
+</div>
+
+<!-- TRACKERS -->
+<div class="sec" id="sec-trackers">
+  <div class="pt">Daily Trackers</div>
+  <div class="ps">Small habits. Big results.</div>
+  <div class="mo-card mb8">
+    <div class="mo-label">Remember</div>
+    <div class="mo-text">Poor sleep raises cortisol. Cortisol stores belly fat. Water flushes it out. These two habits matter more than most people realise.</div>
+  </div>
+  <div class="c">
+    <div class="st">💧 Water Intake</div>
+    <p style="margin-bottom:10px">Each bubble = 1 glass of water. Goal is 8 glasses a day.</p>
+    <div class="water-wrap" id="water-wrap"></div>
+    <div style="text-align:center;margin-top:10px;font-size:.8rem;color:var(--mu)"><span id="water-ct">0</span> / 8 glasses today</div>
+  </div>
+  <div class="c">
+    <div class="st">🌙 Sleep Quality</div>
+    <div class="sleep-row" id="sleep-row"></div>
+    <div style="text-align:center;font-size:.78rem;color:var(--mu);margin-top:6px" id="sleep-lbl">Tap to rate your sleep</div>
+  </div>
+  <div class="c">
+    <div class="fxb">
+      <div class="st" style="margin-bottom:0">⏰ Hours Slept</div>
+      <div class="ctr">
+        <div class="cb" onclick="adjSleep(-.5)">−</div>
+        <div class="cn"><span id="sleep-hrs">7</span>h</div>
+        <div class="cb" onclick="adjSleep(.5)">+</div>
+      </div>
+    </div>
+  </div>
+  <button class="btn btn-f" onclick="saveTrackers()">Save Today's Log ✨</button>
+  <div class="credit">© CatFav · Catrin Favour · All rights reserved</div>
+</div>
+
+<!-- WAIST LOG -->
+<div class="sec" id="sec-waist">
+  <div class="pt">Waist Tracker</div>
+  <div class="ps">Every inch lost is proof you showed up.</div>
+  <div class="c" style="text-align:center">
+    <div style="font-size:.65rem;font-weight:700;color:var(--mu);text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px">Latest Measurement</div>
+    <div class="waist-big"><span id="waist-disp">--</span><span class="waist-unit">"</span></div>
+    <div class="waist-diff" id="waist-diff-disp"></div>
+    <div style="margin-top:14px">
+      <label class="lbl" style="text-align:left">Log today's waist (inches)</label>
+      <input class="inp" id="waist-inp" type="number" placeholder="e.g. 31.5" style="text-align:center;font-size:1.1rem;margin-bottom:8px">
+      <button class="btn btn-f" onclick="logWaist()">Log Measurement 📏</button>
+    </div>
+  </div>
+  <div class="c">
+    <div class="st">Measurement History</div>
+    <div id="waist-hist"></div>
+  </div>
+  <div class="credit">© CatFav · Catrin Favour · All rights reserved</div>
+</div>
+
+<!-- PROGRESS PHOTOS -->
+<div class="sec" id="sec-progress">
+  <div class="pt">Progress Photos</div>
+  <div class="ps">See how far you have come.</div>
+  <div class="c">
+    <div class="st">Week 1 — Before</div>
+    <p style="margin-bottom:10px;font-size:.78rem;color:var(--mu)">Tap a slot to add your photo. Photos save to your device only.</p>
+    <div class="photo-grid">
+      <div class="photo-slot" onclick="document.getElementById('photo-in-1').click()" id="ps1"><div class="photo-slot-ico">📸</div><div class="photo-slot-lbl">Front</div></div>
+      <div class="photo-slot" onclick="document.getElementById('photo-in-2').click()" id="ps2"><div class="photo-slot-ico">📸</div><div class="photo-slot-lbl">Side</div></div>
+    </div>
+  </div>
+  <div class="c">
+    <div class="st">Week 4 — After</div>
+    <div class="photo-grid">
+      <div class="photo-slot" onclick="document.getElementById('photo-in-3').click()" id="ps3"><div class="photo-slot-ico">📸</div><div class="photo-slot-lbl">Front</div></div>
+      <div class="photo-slot" onclick="document.getElementById('photo-in-4').click()" id="ps4"><div class="photo-slot-ico">📸</div><div class="photo-slot-lbl">Side</div></div>
+    </div>
+  </div>
+  <div class="c">
+    <div class="st">My Stats</div>
+    <div class="g2">
+      <div class="sb"><div class="sv" id="st-start">--</div><div class="sl">Starting Waist</div></div>
+      <div class="sb"><div class="sv" id="st-curr">--</div><div class="sl">Current Waist</div></div>
+      <div class="sb"><div class="sv" id="st-goal">--</div><div class="sl">Goal</div></div>
+      <div class="sb"><div class="sv" id="st-lost" style="color:#6BAF6B">--</div><div class="sl">Inches Lost</div></div>
+    </div>
+  </div>
+  <input type="file" id="photo-in-1" accept="image/*" onchange="loadPhoto(this,'ps1','ph1')">
+  <input type="file" id="photo-in-2" accept="image/*" onchange="loadPhoto(this,'ps2','ph2')">
+  <input type="file" id="photo-in-3" accept="image/*" onchange="loadPhoto(this,'ps3','ph3')">
+  <input type="file" id="photo-in-4" accept="image/*" onchange="loadPhoto(this,'ps4','ph4')">
+  <div class="credit">© CatFav · Catrin Favour · All rights reserved</div>
+</div>
+
+<!-- AFFIRMATIONS -->
+<div class="sec" id="sec-affirmations">
+  <div class="pt">Affirmations</div>
+  <div class="ps">Speak it until you see it.</div>
+  <div class="aff-c" onclick="cycleAff()">
+    <div style="font-size:.6rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:7px">Today's Affirmation · Tap to refresh 💫</div>
+    <div class="aff-t" id="aff-main"></div>
+  </div>
+  <div class="c">
+    <div class="st">⭐ My Favourites</div>
+    <div id="aff-favs"><div style="font-size:.8rem;color:var(--mu)">Tap the star on any affirmation below to save it here.</div></div>
+  </div>
+  <div class="c">
+    <div class="st">All Affirmations</div>
+    <div id="aff-list"></div>
+  </div>
+  <div class="credit">© CatFav · Catrin Favour · All rights reserved</div>
+</div>
+
+<!-- HISTORY -->
+<div class="sec" id="sec-history">
+  <div class="pt">Full History</div>
+  <div class="ps">Everything saved to your device.</div>
+  <div class="snav">
+    <div class="stab act" onclick="showHist('all',this)">All</div>
+    <div class="stab" onclick="showHist('workout',this)">Workouts</div>
+    <div class="stab" onclick="showHist('waist',this)">Waist</div>
+    <div class="stab" onclick="showHist('water',this)">Water</div>
+    <div class="stab" onclick="showHist('sleep',this)">Sleep</div>
+  </div>
+  <div id="hist-content"></div>
+  <div class="credit">© CatFav · Catrin Favour · All rights reserved</div>
+</div>
+
+</div><!-- end cnt -->
+
+<script>
+// STATE
+let S = JSON.parse(localStorage.getItem('sw2-state') || '{}');
+function save(){ localStorage.setItem('sw2-state', JSON.stringify(S)); }
+
+// THEMES
+const THEMES = {
+  blushPink:{ a:'#D4607A',a2:'#F0A0B8',bg:'#FDF5F7',sur:'#FFF',card:'#FFEEF3',tx:'#3A1020',mu:'#9E5268',br:'#F5C0CF' },
+  warmRose:{ a:'#C4856A',a2:'#E8B89A',bg:'#FDF8F5',sur:'#FFF',card:'#FFF0EA',tx:'#3D1F0F',mu:'#9E6B52',br:'#F2C9B5' },
+  lavender:{ a:'#9060C0',a2:'#C090E0',bg:'#F8F5FD',sur:'#FFF',card:'#EEE5FA',tx:'#2A1045',mu:'#7050A0',br:'#D0B8EC' },
+  icyBlue:{ a:'#5B8FC4',a2:'#90BBE0',bg:'#F5F8FD',sur:'#FFF',card:'#EBF2FA',tx:'#0E2A45',mu:'#4A7A9E',br:'#B8D5EC' },
+  midnight:{ a:'#E06090',a2:'#C04070',bg:'#1A0814',sur:'#221018',card:'#2D1020',tx:'#F8DDE8',mu:'#C088A8',br:'#6A2848' }
+};
+const TN = { blushPink:'Blush Pink',warmRose:'Warm Rose',lavender:'Lavender',icyBlue:'Icy Blue',midnight:'Midnight Rose' };
+
+function applyTheme(name){
+  S.theme=name; const t=THEMES[name]||THEMES.blushPink;
+  const r=document.documentElement.style;
+  ['a','a2','bg','sur','card','tx','mu','br'].forEach(k=>r.setProperty('--'+k,t[k]));
+  r.setProperty('--gr',`linear-gradient(135deg,${t.a},${t.a2})`);
+  document.body.style.background=t.bg;
+  document.querySelectorAll('.th-chip').forEach(c=>c.classList.toggle('act',c.dataset.theme===name));
+  save();
+}
+function buildThemeChips(){
+  const h=Object.keys(THEMES).map(k=>`<div class="th-chip${S.theme===k?' act':''}" data-theme="${k}" onclick="applyTheme('${k}');document.getElementById('thp').classList.remove('open');buildSetupTh()">${TN[k]}</div>`).join('');
+  document.getElementById('thgrid').innerHTML=h;
+}
+function buildSetupTh(){
+  const h=Object.keys(THEMES).map(k=>`<div class="th-chip${S.theme===k?' act':''}" data-theme="${k}" onclick="applyTheme('${k}');buildSetupTh()">${TN[k]}</div>`).join('');
+  document.getElementById('setup-th').innerHTML=h;
+}
+
+// ONBOARDING
+let obS=0;
+function obNext(n){
+  if(n===1&&!document.getElementById('ob-name').value.trim()){document.getElementById('ob-name').style.borderColor='white';return;}
+  document.getElementById('os'+obS).classList.remove('act');
+  document.getElementById('od'+obS).classList.remove('act');
+  obS=n;
+  document.getElementById('os'+n).classList.add('act');
+  document.getElementById('od'+n).classList.add('act');
+}
+function obsel(el){document.querySelectorAll('.ob-opt').forEach(o=>o.classList.remove('sel'));el.classList.add('sel');}
+function finishOb(){
+  const n=document.getElementById('ob-name').value.trim(); if(!n) return;
+  S.name=n;
+  S.startWaist=parseFloat(document.getElementById('ob-start').value)||null;
+  S.goalWaist=parseFloat(document.getElementById('ob-goal').value)||null;
+  S.favFoods=document.getElementById('ob-foods').value;
+  S.fitness=document.getElementById('ob-fit').value;
+  S.completedDays=S.completedDays||[];
+  S.streak=S.streak||0;
+  S.waistLog=S.waistLog||[];
+  S.waterLog=S.waterLog||[];
+  S.sleepLog=S.sleepLog||[];
+  S.waterCt=S.waterCt||0;
+  S.sleepStars=S.sleepStars||0;
+  S.sleepHrs=S.sleepHrs||7;
+  S.groceryChecked=S.groceryChecked||{};
+  S.plannerData=S.plannerData||{};
+  S.affIdx=S.affIdx||0;
+  S.favAffs=S.favAffs||[];
+  S.effect=S.effect||'none';
+  S.mealEdits=S.mealEdits||{};
+  S.woChecks=S.woChecks||{};
+  save();
+  const ob=document.getElementById('ob');
+  ob.style.transition='opacity .5s';ob.style.opacity='0';
+  setTimeout(()=>{ob.style.display='none';launchApp();},500);
+}
+function launchApp(){
+  document.getElementById('hdr').style.display='block';
+  document.getElementById('cnt').style.display='block';
+  initApp();
+}
+
+// SECTIONS
+function showSec(id,btn){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('act'));
+  document.querySelectorAll('.nb').forEach(b=>b.classList.remove('act'));
+  document.getElementById('sec-'+id).classList.add('act');
+  if(btn) btn.classList.add('act');
+  else document.querySelectorAll('.nb').forEach(b=>{if(b.getAttribute('onclick')&&b.getAttribute('onclick').includes("'"+id+"'"))b.classList.add('act');});
+  window.scrollTo(0,0);
+  if(id==='history') showHist('all',document.querySelector('#sec-history .stab'));
+  if(id==='affirmations'){buildAffirmations();buildAffList();}
+}
+
+// DATA
+const MOTIVATIONS = [
+  'No pain no gain. But every rep is getting you closer.',
+  'The woman who stays consistent wins every time.',
+  'You are not starting over. You are starting stronger.',
+  'She did not get that waist by quitting. Neither will you.',
+  'One day at a time. One inch at a time.',
+  'Your body responds to what you do for it consistently.',
+  'Strong core. Strong mind. That is the whole plan.',
+  'She woke up and did it anyway. That is who you are.',
+  'Discipline is the gap between goals and results.',
+  'Your future body is already thanking you for today.',
+  'Do not shrink. Sculpt.',
+  'Show up today. Future you will be grateful.',
+  'Small actions done consistently change everything.',
+  'You came too far to quit now.',
+  'Progress over perfection. Always.',
+  'Every inch you lose is proof that you showed up.',
+  'She is consistent. She is focused. She is you.',
+  'The hardest part is starting. You already did that.',
+  'Trust the process even when you cannot see the results yet.',
+  'Your commitment to yourself is your greatest flex.',
+  'Pain is temporary. A snatched waist is forever.',
+  'Keep going. The woman you are becoming is worth it.',
+  'Hard work beats talent when talent does not work hard.',
+  'You are not just losing inches. You are gaining confidence.',
+  'This version of you is the one who finishes.',
+  'Every workout is a love letter to your future self.',
+  'She did not wake up like this. She worked for it.',
+  'Consistency is more powerful than motivation.',
+  'Your only competition is the version of you from yesterday.',
+  'One more day. One more step. One more inch closer.',
+];
+
+const AFFIRMATIONS = [
+  'I am becoming the woman I was always meant to be.',
+  'My body is responding beautifully to the care I give it.',
+  'Every day I am getting closer to my goal.',
+  'I am strong, consistent and committed.',
+  'My waist is getting smaller and my confidence is getting bigger.',
+  'I deserve to feel amazing in my body.',
+  'I choose foods that love me back.',
+  'Progress is happening even when I cannot see it yet.',
+  'I am patient with my body and proud of every effort.',
+  'She who stays consistent wins every time.',
+  'My transformation is inevitable.',
+  'I move my body with love and intention.',
+  'Every inch I lose is proof that I showed up for myself.',
+  'I am not in a rush. I am in a glow up.',
+  'My body knows exactly how to transform.',
+  'I celebrate every single small win on this journey.',
+  'I am healthy, energised and radiant.',
+  'I commit to 30 days and I finish what I start.',
+  'She is focused. She is consistent. She is me.',
+  'I release bloat, I release doubt, I release what no longer serves me.',
+  'My discipline is my greatest accessory.',
+  'I am the woman who follows through.',
+  'This is my snatched era and I am claiming it.',
+  'Good things take time and I am worth the wait.',
+  'I show up for myself every single day.',
+  'My core is strong and my body is changing.',
+  'I drink my water, I move my body, I trust the process.',
+  'I am sculpting the body I deserve.',
+  'Every workout brings me one step closer.',
+  'I am proud of myself for not giving up.',
+];
+
+// WORKOUT DATA — Structured 4 weeks
+const WO = {
+  1:{ title:'Day 1 — Foundation', theme:'Week 1: Building the Base', desc:'Today is about learning the movements and activating your core. Go slow. Feel every rep.',
+    exercises:[
+      {n:'Standing Side Crunches',s:'3 sets × 15 reps each side',t:'Squeeze your obliques at the top of each crunch'},
+      {n:'Bicycle Crunches',s:'3 sets × 20 reps',t:'Go slow and controlled — speed kills the results'},
+      {n:'Dead Bug',s:'3 sets × 10 reps each side',t:'Press your lower back flat to the floor the entire time'},
+      {n:'Waist Circles',s:'3 sets × 10 each direction',t:'Big slow circles — let your hips lead'},
+      {n:'Standing Oblique Twists',s:'3 sets × 15 reps',t:'Keep hips still, rotate only your upper body'},
+    ]},
+  2:{ title:'Day 2 — Rest and Stretch', theme:'Week 1: Building the Base', desc:'Rest day. Gentle movement only. Go for a 20-minute walk if you can.',
+    exercises:[
+      {n:'Full Body Stretch',s:'Hold each stretch for 30 seconds',t:'Focus on your hips, lower back and waist'},
+      {n:'Cat-Cow Stretch',s:'2 minutes slow and controlled',t:'Great for your spine and core recovery'},
+      {n:'Child\'s Pose',s:'Hold for 60 seconds',t:'Let your lower back completely release'},
+    ]},
+  3:{ title:'Day 3 — Core Activation', theme:'Week 1: Building the Base', desc:'Building on Day 1. Add one more set to each exercise if you can.',
+    exercises:[
+      {n:'Bicycle Crunches',s:'4 sets × 25 reps',t:'Elbow to opposite knee — make it intentional'},
+      {n:'Russian Twists',s:'3 sets × 20 reps',t:'Feet lifted off the floor for extra oblique burn'},
+      {n:'Side Plank',s:'3 sets × 20 seconds each side',t:'Keep your hips lifted — do not let them sag'},
+      {n:'Standing Knee-to-Elbow',s:'3 sets × 15 each side',t:'Crunch diagonally across your body'},
+      {n:'Hip Dips',s:'3 sets × 12 each side',t:'From a side plank — dip your hip toward the floor'},
+    ]},
+  4:{ title:'Day 4 — Pilates Introduction', theme:'Week 1: Building the Base', desc:'Welcome to your first pilates day. These moves are gentle but powerful for your waist.',
+    exercises:[
+      {n:'Pilates Hundred',s:'1 set × 100 pumps',t:'Pump your arms in small fast movements — core tight the entire time'},
+      {n:'Single Leg Stretch',s:'3 sets × 10 each leg',t:'Pull your knee to your chest and switch — keep your head lifted'},
+      {n:'Pilates Roll-Up',s:'3 sets × 8 reps',t:'Go as slow as you can on the way down — that is where the work is'},
+      {n:'Leg Circles',s:'3 sets × 8 each direction each leg',t:'Keep your lower back pressed to the mat'},
+    ]},
+  5:{ title:'Day 5 — Oblique Focus', theme:'Week 1: Building the Base', desc:'Targeting the sides of your waist today. This is where the snatched shape comes from.',
+    exercises:[
+      {n:'Side Crunches',s:'4 sets × 20 each side',t:'Lift only — do not pull your neck'},
+      {n:'Hip Dips',s:'4 sets × 15 each side',t:'Touch the floor lightly and come back up'},
+      {n:'Standing Wood Chop',s:'3 sets × 15 each side',t:'Use a water bottle for resistance — rotate through your core'},
+      {n:'Oblique V-Sit',s:'3 sets × 12 each side',t:'Balance on your tailbone and crunch to the side'},
+    ]},
+  6:{ title:'Day 6 — Active Recovery', theme:'Week 1: Building the Base', desc:'Light movement today. Walk, stretch, breathe. Let your muscles recover.',
+    exercises:[
+      {n:'20-Minute Walk',s:'Steady pace',t:'Arms swinging — great for your whole core'},
+      {n:'Standing Side Stretch',s:'Hold 30 seconds each side × 3',t:'Feel the full stretch along your waist'},
+      {n:'Seated Spinal Twist',s:'Hold 30 seconds each side × 3',t:'Great for releasing oblique tension'},
+    ]},
+  7:{ title:'Day 7 — Week 1 Finish Strong', theme:'Week 1: Building the Base', desc:'Last day of Week 1. You made it through the foundation. Now do it proud.',
+    exercises:[
+      {n:'Bicycle Crunches',s:'4 sets × 30 reps',t:'Your form should be much better than Day 1'},
+      {n:'Russian Twists',s:'4 sets × 20 reps',t:'Feet lifted the entire time'},
+      {n:'Side Plank',s:'3 sets × 30 seconds each side',t:'Hold it — do not drop those hips'},
+      {n:'Pilates Hundred',s:'1 set × 100 pumps',t:'Core tight, chin slightly tucked'},
+      {n:'Standing Side Crunches',s:'3 sets × 20 each side',t:'Squeeze and hold at the top for a second'},
+    ]},
+  8:{ title:'Day 8 — Build Week Begins', theme:'Week 2: Adding Pilates and Core', desc:'Welcome to Week 2. The intensity goes up this week. You are ready.',
+    exercises:[
+      {n:'Pilates Hundred',s:'2 sets × 100 pumps',t:'Double it this week — yes you can'},
+      {n:'Double Leg Stretch',s:'3 sets × 12 reps',t:'Arms and legs extend out together — core stays lifted'},
+      {n:'Criss Cross',s:'3 sets × 20 reps',t:'The pilates version of bicycle crunches — slower and more controlled'},
+      {n:'Side-Lying Leg Lifts',s:'3 sets × 15 each side',t:'Engages your obliques and outer hip simultaneously'},
+    ]},
+  9:{ title:'Day 9 — Deep Oblique Work', theme:'Week 2: Adding Pilates and Core', desc:'Going deeper into the sides of your waist today.',
+    exercises:[
+      {n:'Side Plank with Hip Dip',s:'3 sets × 15 dips each side',t:'From the side plank position — dip slow and lift controlled'},
+      {n:'Windshield Wipers',s:'3 sets × 10 reps',t:'Legs together, knees bent — resist gravity on the way down'},
+      {n:'Oblique Reach',s:'3 sets × 15 each side',t:'On your back, crunch and reach past your knee to the side'},
+      {n:'Standing Waist Circles',s:'3 sets × 15 each direction',t:'Bigger circles this week'},
+    ]},
+  10:{ title:'Day 10 — Rest and Pilates Flow', theme:'Week 2: Adding Pilates and Core', desc:'Lighter day. Flowing pilates movements only.',
+    exercises:[
+      {n:'Pilates Roll-Up',s:'3 sets × 10 reps',t:'Peeling your spine off the mat one vertebra at a time'},
+      {n:'Spine Stretch Forward',s:'3 sets × 8 reps',t:'Seated, reach forward and feel your entire spine lengthen'},
+      {n:'Cat-Cow Flow',s:'2 minutes',t:'Move with your breath — do not rush this'},
+      {n:'Child\'s Pose',s:'60 seconds',t:'Full recovery for your lower back'},
+    ]},
+  11:{ title:'Day 11 — Core Circuit', theme:'Week 2: Adding Pilates and Core', desc:'Back-to-back exercises with minimal rest. Your waist will feel this tomorrow.',
+    exercises:[
+      {n:'Bicycle Crunches',s:'4 sets × 30 reps',t:'No stopping between sets — 20 second rest only'},
+      {n:'Russian Twists',s:'4 sets × 25 reps',t:'Feet lifted the whole time — hold a water bottle for resistance'},
+      {n:'Hip Dips',s:'4 sets × 20 each side',t:'From side plank — full range of motion'},
+      {n:'Leg Circles',s:'3 sets × 10 each direction',t:'Lower back stays flat the entire time'},
+    ]},
+  12:{ title:'Day 12 — Full Pilates Session', theme:'Week 2: Adding Pilates and Core', desc:'A full pilates-inspired session today. Put your phone down after tapping the YouTube button.',
+    exercises:[
+      {n:'Pilates Hundred',s:'2 sets × 100 pumps',t:'Core activated, legs at 45 degrees'},
+      {n:'Single Leg Stretch',s:'3 sets × 12 each leg',t:'Pull and switch with control'},
+      {n:'Double Leg Stretch',s:'3 sets × 12 reps',t:'Arms and legs reach long — core never releases'},
+      {n:'Criss Cross',s:'3 sets × 20 reps',t:'Elbow to knee — really rotate'},
+      {n:'Roll-Like-a-Ball',s:'3 sets × 10 reps',t:'Round your back and roll gently — massage your spine'},
+    ]},
+  13:{ title:'Day 13 — Waist Sculpt', theme:'Week 2: Adding Pilates and Core', desc:'Pure oblique and waist work today.',
+    exercises:[
+      {n:'Side Crunches',s:'5 sets × 20 each side',t:'This is your highest volume oblique day so far'},
+      {n:'Oblique V-Crunch',s:'4 sets × 12 each side',t:'Balance on your tailbone and crunch side to side'},
+      {n:'Standing Wood Chop',s:'4 sets × 15 each side',t:'Use a filled water bottle — really drive through your core'},
+      {n:'Plank Hip Rotation',s:'3 sets × 15 each side',t:'From a plank position, rotate your hips toward the floor'},
+    ]},
+  14:{ title:'Day 14 — Week 2 Celebration', theme:'Week 2: Adding Pilates and Core', desc:'Two weeks done. You are not the same woman who started Day 1. Finish this week strong.',
+    exercises:[
+      {n:'Full Core Burn Circuit',s:'Complete each exercise back to back — rest 45 seconds between rounds — do 3 rounds',t:''},
+      {n:'Bicycle Crunches',s:'× 30 reps',t:'No rest within the circuit'},
+      {n:'Russian Twists',s:'× 25 reps',t:'Feet lifted'},
+      {n:'Side Plank with Hip Dip',s:'× 15 each side',t:''},
+      {n:'Pilates Hundred',s:'× 50 pumps',t:'Half the count — full the intensity'},
+    ]},
+  15:{ title:'Day 15 — Deep Core Begins', theme:'Week 3: Longer Holds, More Burn', desc:'Week 3 is where your waist really starts to change. Longer holds. Deeper work. More burn.',
+    exercises:[
+      {n:'Plank Hold',s:'3 sets × 45 seconds',t:'Flat back, engaged core — no sagging hips'},
+      {n:'Side Plank Hold',s:'3 sets × 45 seconds each side',t:'Stack your feet or stagger them — hold it'},
+      {n:'Dead Bug',s:'4 sets × 12 each side',t:'Opposite arm and leg extend together — slow'},
+      {n:'Pilates Teaser',s:'3 sets × 8 reps',t:'Full body balances on your tailbone — arms and legs lift together'},
+    ]},
+  16:{ title:'Day 16 — Isometric Core', theme:'Week 3: Longer Holds, More Burn', desc:'Holds and squeezes today. Isometric work shapes the waist in ways crunches cannot.',
+    exercises:[
+      {n:'Hollow Body Hold',s:'3 sets × 30 seconds',t:'Lower back pressed down, arms and legs just above the floor'},
+      {n:'Side Plank Hold',s:'4 sets × 40 seconds each side',t:'Do not let that hip drop'},
+      {n:'Plank with Shoulder Taps',s:'3 sets × 20 taps',t:'Keep your hips completely still while you tap'},
+      {n:'Seated Twist Hold',s:'3 sets × 20 seconds each side',t:'Rotate and hold — feel the oblique squeeze'},
+    ]},
+  17:{ title:'Day 17 — Pilates Deep Core', theme:'Week 3: Longer Holds, More Burn', desc:'Advanced pilates movements today. Go to Lidia Mera\'s channel for a guided session.',
+    exercises:[
+      {n:'Pilates Teaser',s:'4 sets × 10 reps',t:'Full extension — balance on your tailbone'},
+      {n:'Corkscrew',s:'3 sets × 8 each direction',t:'Both legs together, circle them slowly — control is everything'},
+      {n:'Swan Prep',s:'3 sets × 10 reps',t:'Strengthens your back extensors which support your core'},
+      {n:'Spine Twist',s:'3 sets × 8 each side',t:'Sitting tall, rotate as far as you can without moving your hips'},
+    ]},
+  18:{ title:'Day 18 — Active Rest', theme:'Week 3: Longer Holds, More Burn', desc:'Rest your muscles but keep your body moving.',
+    exercises:[
+      {n:'30-Minute Walk',s:'Brisk pace',t:'Arm swing helps work your obliques as you walk'},
+      {n:'Hip Flexor Stretch',s:'Hold 45 seconds each side × 3',t:'Important for protecting your lower back during core work'},
+      {n:'Full Body Foam Roll',s:'If available — 15 minutes',t:'Focus on your lower back, glutes and outer thighs'},
+    ]},
+  19:{ title:'Day 19 — Power Core Circuit', theme:'Week 3: Longer Holds, More Burn', desc:'High intensity core circuit today. No excuses.',
+    exercises:[
+      {n:'V-Ups',s:'4 sets × 15 reps',t:'Full body folds in half — if too hard, alternate one leg at a time'},
+      {n:'Bicycle Crunches',s:'4 sets × 40 reps',t:'Your highest rep count yet — keep going'},
+      {n:'Side Plank with Hip Dip',s:'4 sets × 20 each side',t:'Do not drop between the sets'},
+      {n:'Russian Twists with hold',s:'3 sets × 20 reps',t:'At the top of each twist, hold for a count of 2'},
+      {n:'Plank Hold',s:'3 sets × 60 seconds',t:'One full minute. You can do this.'},
+    ]},
+  20:{ title:'Day 20 — Pure Pilates Flow', theme:'Week 3: Longer Holds, More Burn', desc:'Full pilates session. Follow along with Lidia Mera on YouTube for best results.',
+    exercises:[
+      {n:'Rolling Like a Ball',s:'3 sets × 10 reps',t:'Massage your spine and activate your deep core'},
+      {n:'Double Leg Stretch',s:'4 sets × 15 reps',t:'Arms reach overhead, legs extend long — then pull back in'},
+      {n:'Criss Cross',s:'4 sets × 25 reps',t:'Slow rotation — really feel each side'},
+      {n:'Pilates Teaser',s:'4 sets × 10 reps',t:'The hardest exercise in this program. You are ready.'},
+      {n:'Swan Dive',s:'3 sets × 8 reps',t:'Full back extension — works your postural muscles and core together'},
+    ]},
+  21:{ title:'Day 21 — Week 3 Finale', theme:'Week 3: Longer Holds, More Burn', desc:'Three weeks in. You are not the same woman. Celebrate with this full session.',
+    exercises:[
+      {n:'Plank Hold',s:'4 sets × 60 seconds',t:'Four full minutes of plank across this session'},
+      {n:'Side Plank Hold',s:'4 sets × 45 seconds each side',t:'Best hold yet'},
+      {n:'V-Ups',s:'4 sets × 15 reps',t:'Full extension every single rep'},
+      {n:'Pilates Hundred',s:'2 sets × 100 pumps',t:'Core is a furnace right now'},
+      {n:'Bicycle Crunches',s:'3 sets × 40 reps',t:'Go slow. Make every rep count.'},
+    ]},
+  22:{ title:'Day 22 — Intensity Week Begins', theme:'Week 4: Full Pilates and Deep Core Circuits', desc:'Week 4. This is the final push. Your waist is changing. Do not stop now.',
+    exercises:[
+      {n:'Pilates Hundred',s:'3 sets × 100 pumps',t:'Three full sets — you have been building to this'},
+      {n:'Teaser',s:'4 sets × 12 reps',t:'Full extension each time'},
+      {n:'Corkscrew',s:'4 sets × 10 each direction',t:'Both legs together in a slow controlled circle'},
+      {n:'Criss Cross',s:'4 sets × 30 reps',t:'Maximum rotation — elbow past the knee'},
+      {n:'Plank Hold',s:'3 sets × 75 seconds',t:'Building to 90 seconds by end of week'},
+    ]},
+  23:{ title:'Day 23 — Full Circuit', theme:'Week 4: Full Pilates and Deep Core Circuits', desc:'Back to back. Minimal rest. Maximum results.',
+    exercises:[
+      {n:'4 Rounds — 30 second rest between rounds',s:'Complete all exercises before resting',t:''},
+      {n:'Bicycle Crunches',s:'× 40 reps',t:''},
+      {n:'Russian Twists',s:'× 30 reps',t:'Feet lifted — hold weight if you have it'},
+      {n:'V-Ups',s:'× 15 reps',t:''},
+      {n:'Side Plank Hold',s:'× 30 seconds each side',t:''},
+      {n:'Dead Bug',s:'× 12 each side',t:''},
+    ]},
+  24:{ title:'Day 24 — Pilates Advanced', theme:'Week 4: Full Pilates and Deep Core Circuits', desc:'Advanced pilates session. Use Lidia Mera\'s channel. Bookmark it.',
+    exercises:[
+      {n:'Teaser',s:'5 sets × 12 reps',t:'Five sets — you have earned this level'},
+      {n:'Swan Dive',s:'4 sets × 10 reps',t:'Full back extension with control'},
+      {n:'Boomerang',s:'3 sets × 8 reps',t:'Combines roll-up, teaser and more — advanced but you are ready'},
+      {n:'Spine Twist',s:'4 sets × 10 each side',t:'Tall spine — rotate as far as possible'},
+    ]},
+  25:{ title:'Day 25 — Active Rest', theme:'Week 4: Full Pilates and Deep Core Circuits', desc:'Rest. Stretch. Walk. Your body is transforming — let it recover.',
+    exercises:[
+      {n:'45-Minute Walk',s:'Comfortable pace',t:'Your longest walk yet'},
+      {n:'Full Body Stretch Routine',s:'20 minutes',t:'Focus on waist, hips and lower back'},
+      {n:'Breathing Exercises',s:'5 minutes of deep belly breathing',t:'Activates your transverse abdominis — the deepest core muscle'},
+    ]},
+  26:{ title:'Day 26 — Waist Finisher', theme:'Week 4: Full Pilates and Deep Core Circuits', desc:'Pure oblique and waist sculpting. Four days left.',
+    exercises:[
+      {n:'Side Crunches',s:'5 sets × 25 each side',t:'Your highest volume oblique workout of the program'},
+      {n:'Hip Dips',s:'5 sets × 20 each side',t:'From side plank — full range every rep'},
+      {n:'Standing Wood Chop',s:'4 sets × 20 each side',t:'Heavy water bottle — drive through your core'},
+      {n:'Oblique V-Crunch',s:'4 sets × 15 each side',t:'Balance on your tailbone — side to side with control'},
+    ]},
+  27:{ title:'Day 27 — Deep Core Finale', theme:'Week 4: Full Pilates and Deep Core Circuits', desc:'One of the hardest workouts in this program. Three days from the finish line.',
+    exercises:[
+      {n:'Hollow Body Hold',s:'4 sets × 45 seconds',t:'Lower back sealed to the floor — legs and arms hovering'},
+      {n:'Plank Hold',s:'4 sets × 90 seconds',t:'90 full seconds. You have been building to this all month.'},
+      {n:'Pilates Teaser',s:'5 sets × 12 reps',t:'Five sets of your hardest exercise'},
+      {n:'Dead Bug',s:'4 sets × 15 each side',t:'Opposite arm and leg — slow and deliberate'},
+    ]},
+  28:{ title:'Day 28 — Week 4 Done', theme:'Week 4: Full Pilates and Deep Core Circuits', desc:'Four weeks of showing up. Two days left. Do not slow down now.',
+    exercises:[
+      {n:'Complete Circuit — 3 Rounds',s:'Rest 60 seconds between rounds',t:''},
+      {n:'Pilates Hundred',s:'× 100 pumps',t:''},
+      {n:'Teaser',s:'× 12 reps',t:''},
+      {n:'Bicycle Crunches',s:'× 40 reps',t:''},
+      {n:'Side Plank Hold',s:'× 45 seconds each side',t:''},
+      {n:'V-Ups',s:'× 15 reps',t:''},
+    ]},
+  29:{ title:'Day 29 — Almost There', theme:'Final Days: Victory Lap', desc:'One day from the finish line. Give this everything you have.',
+    exercises:[
+      {n:'Best Session Yet',s:'Choose your 5 favourite exercises from the whole program',t:'Do 4 sets of each — this is your personal celebration workout'},
+      {n:'Suggested: Pilates Hundred',s:'2 sets × 100 pumps',t:''},
+      {n:'Suggested: Teaser',s:'3 sets × 12 reps',t:''},
+      {n:'Suggested: Side Plank Hold',s:'3 sets × 60 seconds each',t:''},
+      {n:'Suggested: Bicycle Crunches',s:'3 sets × 40 reps',t:''},
+      {n:'Suggested: V-Ups',s:'3 sets × 15 reps',t:''},
+    ]},
+  30:{ title:'Day 30 — You Did It', theme:'Final Days: Victory Lap', desc:'30 days. You showed up. You changed. This workout is a celebration of everything you built.',
+    exercises:[
+      {n:'Victory Circuit — 3 Rounds',s:'You choose the rest time — you know your body now',t:''},
+      {n:'Pilates Hundred',s:'× 100 pumps',t:'You started with this. End with it.'},
+      {n:'Teaser',s:'× 12 reps',t:''},
+      {n:'Plank Hold',s:'× 90 seconds',t:'Hold it proud'},
+      {n:'Bicycle Crunches',s:'× 40 reps',t:''},
+      {n:'Standing Waist Circles',s:'× 20 each direction',t:'The first exercise you ever did. Now it feels easy.'},
+    ]},
+};
+
+// MEAL DATA — 30 days
+function defaultMeal(day,type){
+  const meals={
+    Breakfast:['Scrambled eggs with spinach and avocado on sourdough','Greek yoghurt with berries and honey','Oatmeal with banana and cinnamon','Smoothie with spinach, banana, protein and almond milk','Eggs your way with whole grain toast','Overnight oats with chia seeds and mixed berries','Avocado toast with poached eggs','Protein pancakes with fresh fruit','Egg white omelette with mushrooms','Green smoothie with kale and pineapple','Acai bowl with granola and banana','French toast on whole grain with berries','Full breakfast with eggs and turkey sausage','Cottage cheese bowl with fruit','Scrambled eggs with smoked salmon','Greek yoghurt parfait with granola','Oatmeal with almond butter and apple slices','Smoothie bowl with seeds and coconut','Eggs and sweet potato hash','Spinach and feta omelette','Overnight oats with protein powder','Banana pancakes with maple syrup','Chia pudding with mango','Green protein smoothie','Avocado and egg on rye toast','Greek yoghurt with walnuts and honey','Veggie scramble with whole grain toast','Berry smoothie with flaxseed','Oatmeal with mixed berries and cinnamon','Celebratory breakfast of your choice'],
+    Lunch:['Grilled salmon with brown rice and salad','Chicken and avocado salad with olive oil','Lentil soup with sourdough bread','Turkey avocado wrap with side salad','Shrimp and avocado salad','Grilled chicken bowl with quinoa','Tuna salad on whole grain crackers','Big leafy salad with grilled protein','Mediterranean bowl with hummus and falafel','Chicken and vegetable soup with bread','Ground turkey rice bowl','Smoked salmon salad','Lentil and vegetable curry with rice','Grilled fish tacos with avocado','Chickpea and spinach stew','Thai chicken salad with ginger dressing','Beef and vegetable stir fry with rice','Quinoa bowl with roasted vegetables','Turkey meatball sub on whole grain','Greek salad with grilled chicken','Salmon poke bowl','Chicken burrito bowl','Lentil and sweet potato soup','Grilled prawn salad','Chicken and vegetable fried rice','Avocado chicken salad wrap','Grilled salmon and quinoa','Vegetable and bean soup','Chicken caesar salad','Your favourite lunch meal — enjoy it fully'],
+    Dinner:['Baked sweet potato with turkey mince and broccoli','Stir fry chicken with vegetables and brown rice','Baked cod with asparagus and quinoa','Grilled chicken thighs with roasted sweet potato','Turmeric chicken stew with your favourite rice','Baked salmon with green beans and butter','Turkey meatballs with courgette noodles','Chicken and vegetable curry with brown rice','Stuffed bell peppers with lean mince','Baked chicken with roasted root vegetables','Grilled fish with mashed sweet potato','Ground turkey tacos with lettuce wraps','Salmon with garlic butter and asparagus','Chicken breast with roasted broccoli','Beef stir fry with mixed vegetables','Baked cod with lemon herb butter','Chicken thighs with sweet potato mash','Turkey bolognese with courgette noodles','Prawn stir fry with brown rice','Baked chicken with roasted cauliflower','Salmon and quinoa with steamed greens','Chicken and vegetable soup','Turkey chilli with brown rice','Baked fish with roasted vegetables','Chicken breast with green beans and almonds','Grilled salmon with sweet potato','Prawn and avocado rice bowl','Baked chicken with roasted tomatoes','Turkey and vegetable stew','Your favourite dinner — you earned it'],
+    Snack:['Blueberries and walnuts','Apple with almond butter','Dark chocolate and herbal tea','Boiled egg and bell pepper slices','Greek yoghurt with honey','Celery with almond butter','Mixed nuts','Banana and peanut butter','Rice cakes with avocado','Cucumber and hummus','Orange and walnuts','Berries with coconut yoghurt','Protein shake','Dates with almond butter','Sliced apple with cinnamon','Edamame','Carrot sticks with hummus','Handful of cashews and dried mango','Pear and cheese','Smoothie','Dark chocolate and almonds','Chia pudding','Mango slices','Peach and yoghurt','Watermelon slices','Grapes and cheese','Kiwi and strawberries','Protein bar','Fresh fruit of your choice','Whatever you love — no guilt']
+  };
+  return meals[type][(day-1)%30];
+}
+
+// GROCERY DATA
+const GROCERY = {
+  'Proteins 🥩':['Chicken breast or thighs','Salmon fillets','Lean ground turkey','Shrimp or prawns','Eggs (dozen)','Greek yoghurt','Canned tuna or salmon','Tofu or tempeh','Cottage cheese'],
+  'Vegetables 🥦':['Spinach or kale','Broccoli','Sweet potatoes','Asparagus','Bell peppers','Cucumber','Tomatoes','Carrots','Avocados','Celery','Mushrooms','Courgette','Cauliflower'],
+  'Fruits 🍎':['Blueberries','Strawberries','Banana','Apples','Lemons and limes','Mango','Pineapple','Mixed berries'],
+  'Grains and Carbs 🌾':['Brown rice','Quinoa','Oats','Sourdough bread','Whole grain bread or wraps','Lentils','Chickpeas','Rice cakes'],
+  'Healthy Fats 🫒':['Olive oil extra virgin','Butter grass-fed','Almond butter or peanut butter','Walnuts','Cashews','Dark chocolate 70 percent or higher'],
+  'Pantry 🧂':['Chia seeds','Flaxseeds','Turmeric','Garlic fresh','Ginger fresh','Cinnamon','Mixed herbs','Sea salt','Black pepper','Coconut oil'],
+  'Drinks 🍵':['Green tea','Herbal tea','Almond milk or oat milk','Coconut water','Sparkling water','Protein powder'],
+};
+
+// INIT
+function initApp(){
+  if(S.theme) applyTheme(S.theme);
+  buildThemeChips();buildSetupTh();
+  loadSetup();updateHome();buildWorkouts();buildMeals();
+  buildPlanner();buildGrocery();buildTrackers();buildWaistHistory();
+  buildAffirmations();buildAffList();updateStats();loadPhotos();
+  if(S.effect&&S.effect!=='none') startEffect(S.effect);
+}
+
+function updateHome(){
+  const n=S.name||'Beautiful';
+  document.getElementById('hmn').textContent=n;
+  document.getElementById('hnm').textContent=S.name?S.name+"'s App":'';
+  const done=(S.completedDays||[]).length;
+  const pct=Math.round((done/30)*100);
+  document.getElementById('prog-bar').style.width=pct+'%';
+  document.getElementById('prog-pct').textContent=pct+'%';
+  document.getElementById('prog-lbl').textContent=done+' of 30 workout days done.';
+  document.getElementById('home-day').textContent='Day '+done;
+  document.getElementById('home-streak').textContent=S.streak||0;
+  document.getElementById('strkb').textContent='🔥 '+(S.streak||0)+' days';
+  if(S.waistLog&&S.waistLog.length) document.getElementById('home-waist').textContent=S.waistLog[0].val+'"';
+  if(S.goalWaist) document.getElementById('home-goal').textContent=S.goalWaist+'"';
+  const day=new Date().getDay();
+  document.getElementById('hma').textContent=MOTIVATIONS[day%7];
+  document.getElementById('home-mo').textContent=MOTIVATIONS[(day+3)%MOTIVATIONS.length];
+  document.getElementById('home-aff').textContent=AFFIRMATIONS[S.affIdx||0];
+}
+
+// SETUP
+function loadSetup(){
+  if(S.name) document.getElementById('s-name').value=S.name;
+  if(S.startWaist) document.getElementById('s-start').value=S.startWaist;
+  if(S.goalWaist) document.getElementById('s-goal').value=S.goalWaist;
+  if(S.favFoods) document.getElementById('s-foods').value=S.favFoods;
+  if(S.fitness) document.getElementById('s-fit').value=S.fitness;
+}
+function saveSetup(){
+  S.name=document.getElementById('s-name').value.trim()||S.name;
+  S.startWaist=parseFloat(document.getElementById('s-start').value)||S.startWaist;
+  S.goalWaist=parseFloat(document.getElementById('s-goal').value)||S.goalWaist;
+  S.favFoods=document.getElementById('s-foods').value;
+  S.fitness=document.getElementById('s-fit').value;
+  save();updateHome();updateStats();toast('Setup saved! ✨');
+}
+
+// WORKOUTS
+function buildWorkouts(){
+  const ranges=[[1,7],[8,14],[15,21],[22,28],[29,30]];
+  const ids=['wk1','wk2','wk3','wk4','wk5'];
+  ranges.forEach((r,wi)=>{
+    let h='';
+    for(let d=r[0];d<=r[1];d++){
+      const done=(S.completedDays||[]).includes(d);
+      h+=`<div class="dc${done?' done':''}" onclick="openWoDay(${d})" id="dc${d}"><div class="dnum">${d}</div>${done?'<div class="dck">✓</div>':''}</div>`;
+    }
+    document.getElementById(ids[wi]).innerHTML=h;
+  });
+  const done=(S.completedDays||[]).length;
+  document.getElementById('wo-bar').style.width=(done/30*100)+'%';
+  document.getElementById('wo-lbl').textContent=done+' of 30 done';
+}
+
+function openWoDay(d){
+  const wo=WO[d];if(!wo)return;
+  const key='d'+d;
+  if(!S.woChecks)S.woChecks={};
+  if(!S.woChecks[key])S.woChecks[key]={};
+  const moIdx=d%MOTIVATIONS.length;
+  const exHtml=wo.exercises.map((ex,i)=>`
+    <div class="ex-item">
+      <div class="ex-chk${S.woChecks[key][i]?' on':''}" onclick="togEx(${d},${i},this)">${S.woChecks[key][i]?'✓':''}</div>
+      <div>
+        <div class="ex-name">${ex.n}</div>
+        <div class="ex-det">${ex.s}${ex.t?' · '+ex.t:''}</div>
+      </div>
+    </div>
+  `).join('');
+  document.getElementById('wo-detail').innerHTML=`
+    <div class="ca" style="margin-top:11px">
+      <div style="color:rgba(255,255,255,.8);font-size:.63rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:4px">${wo.theme}</div>
+      <div style="font-family:var(--sc);font-size:1.9rem;color:white;margin-bottom:4px">${wo.title}</div>
+      <div style="color:rgba(255,255,255,.88);font-size:.8rem;line-height:1.5;font-style:italic;font-family:var(--df)">${wo.desc}</div>
+    </div>
+    <div class="mo-card">
+      <div class="mo-label">Motivation for Today</div>
+      <div class="mo-text">${MOTIVATIONS[moIdx]}</div>
+    </div>
+    <div class="c">
+      <div class="st">Today's Exercises</div>
+      ${exHtml}
+      <button class="btn-yt" onclick="window.open('https://youtube.com/@lidiavmera','_blank')">▶ Watch on YouTube — Lidia Mera's Channel</button>
+      <button class="btn btn-f" style="margin-top:8px" onclick="completeDay(${d})">Mark Day ${d} Complete ✓</button>
+    </div>
+  `;
+  document.getElementById('wo-detail').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+function togEx(d,i,el){
+  const key='d'+d;
+  if(!S.woChecks)S.woChecks={};
+  if(!S.woChecks[key])S.woChecks[key]={};
+  S.woChecks[key][i]=!S.woChecks[key][i];
+  el.classList.toggle('on');el.innerHTML=S.woChecks[key][i]?'✓':'';save();
+}
+
+function completeDay(d){
+  if(!S.completedDays)S.completedDays=[];
+  if(!S.completedDays.includes(d))S.completedDays.push(d);
+  S.streak=(S.completedDays||[]).length;
+  if(!S.woHistory)S.woHistory=[];
+  S.woHistory.unshift({day:d,date:new Date().toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}),title:WO[d]?.title||'Day '+d});
+  save();buildWorkouts();updateHome();
+  toast('Day '+d+' done! You are unstoppable 🔥');
+}
+
+// MEALS — 30 days editable
+let mealWeekView=1;
+function buildMeals(){
+  const tabs=document.getElementById('meal-week-tabs');
+  tabs.innerHTML=[1,2,3,4].map(w=>`<div class="stab${w===1?' act':''}" onclick="switchMealWeek(${w},this)">Week ${w}</div>`).join('');
+  renderMealWeek(1);
+}
+function switchMealWeek(w,el){
+  mealWeekView=w;
+  document.querySelectorAll('#meal-week-tabs .stab').forEach(t=>t.classList.remove('act'));
+  el.classList.add('act');renderMealWeek(w);
+}
+function renderMealWeek(w){
+  const start=(w-1)*7+1;const end=Math.min(w*7,30);
+  const days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+  let h='';
+  for(let d=start;d<=end;d++){
+    const dayName=days[(d-1)%7];
+    h+=`<div class="meal-day-wrap"><div class="meal-day-hd">Day ${d} — ${dayName}</div>`;
+    ['Breakfast','Lunch','Dinner','Snack'].forEach(type=>{
+      const key=`m${d}-${type}`;
+      const val=(S.mealEdits&&S.mealEdits[key])||defaultMeal(d,type);
+      h+=`<div class="meal-block">
+        <div class="meal-tag">${type}</div>
+        <textarea class="meal-editable" id="${key}" onchange="saveMealEdit('${key}',this.value)" rows="2">${val}</textarea>
+      </div>`;
+    });
+    h+='</div>';
+  }
+  document.getElementById('meal-content').innerHTML=h;
+}
+function saveMealEdit(key,val){
+  if(!S.mealEdits)S.mealEdits={};
+  S.mealEdits[key]=val;save();
+}
+
+// PLANNER — weekly reusable
+const PLAN_DAYS=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const PLAN_MEALS=['Breakfast','Lunch','Dinner','Snack'];
+function buildPlanner(){
+  document.getElementById('planner-content').innerHTML=PLAN_DAYS.map(day=>`
+    <div class="plan-day">
+      <div class="plan-day-hd">${day}</div>
+      ${PLAN_MEALS.map(m=>`
+        <div class="plan-row">
+          <div class="plan-lbl">${m}</div>
+          <input class="plan-inp" id="pl-${day}-${m}" placeholder="Add meal..." value="${(S.plannerData&&S.plannerData[day]&&S.plannerData[day][m])||''}">
+        </div>
+      `).join('')}
+    </div>
+  `).join('');
+}
+function savePlanner(){
+  S.plannerData={};
+  PLAN_DAYS.forEach(day=>{
+    S.plannerData[day]={};
+    PLAN_MEALS.forEach(m=>{S.plannerData[day][m]=document.getElementById('pl-'+day+'-'+m)?.value||'';});
+  });
+  save();toast('Meal plan saved! ✨');
+}
+
+// GROCERY
+function buildGrocery(){
+  document.getElementById('groc-content').innerHTML=Object.entries(GROCERY).map(([cat,items])=>`
+    <div class="c">
+      <div class="groc-cat">${cat}</div>
+      ${items.map((item,i)=>{
+        const key=cat+i;const checked=S.groceryChecked&&S.groceryChecked[key];
+        return `<div class="groc-item" onclick="togGroc('${key}',this)">
+          <div class="gchk${checked?' on':''}">${checked?'✓':''}</div>
+          <div class="gnm${checked?' done':''}">${item}</div>
+        </div>`;
+      }).join('')}
+    </div>
+  `).join('');
+}
+function togGroc(key,row){
+  if(!S.groceryChecked)S.groceryChecked={};
+  S.groceryChecked[key]=!S.groceryChecked[key];
+  const chk=row.querySelector('.gchk');const nm=row.querySelector('.gnm');
+  chk.classList.toggle('on');chk.innerHTML=S.groceryChecked[key]?'✓':'';
+  nm.classList.toggle('done');save();
+}
+function resetGrocery(){S.groceryChecked={};save();buildGrocery();toast('List reset 🛒');}
+
+// TRACKERS
+function buildTrackers(){
+  const ww=document.getElementById('water-wrap');ww.innerHTML='';
+  for(let i=0;i<8;i++){
+    const d=document.createElement('div');
+    d.className='wdrop'+(i<(S.waterCt||0)?' full':'');
+    d.innerHTML=i<(S.waterCt||0)?'💧':'○';
+    d.onclick=()=>togWater(i);ww.appendChild(d);
+  }
+  document.getElementById('water-ct').textContent=S.waterCt||0;
+  const sr=document.getElementById('sleep-row');sr.innerHTML='';
+  ['😩','😪','😐','😊','🌟'].forEach((e,i)=>{
+    const d=document.createElement('div');
+    d.className='ss'+(i<(S.sleepStars||0)?' on':'');
+    d.textContent=e;d.onclick=()=>rateSleep(i+1);sr.appendChild(d);
+  });
+  const labels=['','Rough night','Could be better','Not bad','Good sleep','Amazing sleep!'];
+  document.getElementById('sleep-lbl').textContent=labels[S.sleepStars||0]||'Tap to rate your sleep';
+  document.getElementById('sleep-hrs').textContent=S.sleepHrs||7;
+}
+function togWater(i){
+  S.waterCt=i<(S.waterCt||0)?i:i+1;buildTrackers();save();
+  if(S.waterCt===8)toast('8 glasses done! You are glowing 💧');
+}
+function rateSleep(n){S.sleepStars=n;buildTrackers();save();}
+function adjSleep(amt){S.sleepHrs=Math.min(12,Math.max(4,(S.sleepHrs||7)+amt));document.getElementById('sleep-hrs').textContent=S.sleepHrs;save();}
+function saveTrackers(){
+  const today=new Date().toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+  if(!S.waterLog)S.waterLog=[];
+  if(!S.sleepLog)S.sleepLog=[];
+  S.waterLog.unshift({date:today,glasses:S.waterCt||0});
+  S.sleepLog.unshift({date:today,stars:S.sleepStars||0,hours:S.sleepHrs||7});
+  save();toast("Today's log saved! ✨");
+}
+
+// WAIST
+function logWaist(){
+  const v=parseFloat(document.getElementById('waist-inp').value);
+  if(!v){toast('Enter a measurement first');return;}
+  if(!S.waistLog)S.waistLog=[];
+  const today=new Date().toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+  S.waistLog.unshift({val:v,date:today,day:(S.completedDays||[]).length+1});
+  document.getElementById('waist-inp').value='';
+  buildWaistHistory();updateStats();updateHome();save();
+  toast('Measurement logged! 📏');
+}
+function buildWaistHistory(){
+  const c=document.getElementById('waist-hist');
+  if(!S.waistLog||!S.waistLog.length){c.innerHTML='<div style="color:var(--mu);font-size:.8rem;padding:8px 0">No measurements yet. Log your first one above.</div>';return;}
+  document.getElementById('waist-disp').textContent=S.waistLog[0].val;
+  const start=S.startWaist||S.waistLog[S.waistLog.length-1].val;
+  const diff=(start-S.waistLog[0].val).toFixed(1);
+  document.getElementById('waist-diff-disp').textContent=diff>0?'You have lost '+diff+' inches so far!':'';
+  c.innerHTML=S.waistLog.map(e=>`<div class="waist-log-item"><span class="wli-day">Day ${e.day} · ${e.date}</span><span class="wli-val">${e.val}"</span></div>`).join('');
+}
+
+// STATS
+function updateStats(){
+  const curr=S.waistLog&&S.waistLog.length?S.waistLog[0].val:'--';
+  document.getElementById('st-start').textContent=(S.startWaist||'--')+(S.startWaist?'"':'');
+  document.getElementById('st-curr').textContent=curr+(curr!=='--'?'"':'');
+  document.getElementById('st-goal').textContent=(S.goalWaist||'--')+(S.goalWaist?'"':'');
+  if(curr!=='--'&&S.startWaist){const l=(S.startWaist-curr).toFixed(1);document.getElementById('st-lost').textContent=l>0?'-'+l+'"':'0"';}
+}
+
+// PHOTOS
+function loadPhoto(input,slotId,key){
+  const file=input.files[0];if(!file)return;
+  const reader=new FileReader();
+  reader.onload=e=>{
+    const slot=document.getElementById(slotId);
+    let img=slot.querySelector('img');
+    if(!img){img=document.createElement('img');slot.appendChild(img);}
+    img.src=e.target.result;
+    slot.querySelector('.photo-slot-ico').style.display='none';
+    slot.querySelector('.photo-slot-lbl').style.display='none';
+    try{localStorage.setItem('sw2-photo-'+key,e.target.result);}catch(err){}
+    toast('Photo saved! 📸');
+  };
+  reader.readAsDataURL(file);
+}
+function loadPhotos(){
+  [['ps1','ph1'],['ps2','ph2'],['ps3','ph3'],['ps4','ph4']].forEach(([sid,key])=>{
+    try{
+      const data=localStorage.getItem('sw2-photo-'+key);
+      if(!data)return;
+      const slot=document.getElementById(sid);if(!slot)return;
+      const img=document.createElement('img');img.src=data;slot.appendChild(img);
+      slot.querySelector('.photo-slot-ico').style.display='none';
+      slot.querySelector('.photo-slot-lbl').style.display='none';
+    }catch(e){}
+  });
+}
+
+// AFFIRMATIONS
+function cycleAff(){
+  S.affIdx=((S.affIdx||0)+1)%AFFIRMATIONS.length;
+  document.getElementById('home-aff').textContent=AFFIRMATIONS[S.affIdx];
+  if(document.getElementById('aff-main'))document.getElementById('aff-main').textContent=AFFIRMATIONS[S.affIdx];
+  save();
+}
+function buildAffirmations(){
+  if(document.getElementById('aff-main'))document.getElementById('aff-main').textContent=AFFIRMATIONS[S.affIdx||0];
+  buildFavAffs();
+}
+function buildFavAffs(){
+  const favs=S.favAffs||[];
+  const c=document.getElementById('aff-favs');
+  if(!favs.length){c.innerHTML='<div style="font-size:.8rem;color:var(--mu)">Tap the star on any affirmation below to save it here.</div>';return;}
+  c.innerHTML=favs.map(i=>`<div style="font-family:var(--df);font-size:.93rem;font-style:italic;color:var(--tx);line-height:1.6;padding:8px 0;border-bottom:1px solid var(--br)">${AFFIRMATIONS[i]}</div>`).join('');
+}
+function buildAffList(){
+  const c=document.getElementById('aff-list');if(!c)return;
+  const favs=S.favAffs||[];
+  c.innerHTML=AFFIRMATIONS.map((a,i)=>`
+    <div class="aff-item">
+      <div class="aff-fav" onclick="togFav(${i},this)">${favs.includes(i)?'⭐':'☆'}</div>
+      <div class="aff-txt">${a}</div>
+    </div>
+  `).join('');
+}
+function togFav(i,el){
+  if(!S.favAffs)S.favAffs=[];
+  if(S.favAffs.includes(i)){S.favAffs=S.favAffs.filter(x=>x!==i);el.textContent='☆';}
+  else{S.favAffs.push(i);el.textContent='⭐';}
+  save();buildFavAffs();
+  toast(S.favAffs.includes(i)?'Added to favourites ⭐':'Removed from favourites');
+}
+
+// HISTORY
+function showHist(type,btn){
+  if(btn){document.querySelectorAll('#sec-history .stab').forEach(t=>t.classList.remove('act'));btn.classList.add('act');}
+  const c=document.getElementById('hist-content');
+  let items=[];
+  if(type==='all'||type==='workout'){
+    (S.woHistory||[]).forEach(h=>items.push({date:h.date,title:'Workout Complete',val:h.title,icon:'💪',type:'workout'}));
+  }
+  if(type==='all'||type==='waist'){
+    (S.waistLog||[]).forEach(h=>items.push({date:h.date,title:'Waist Logged',val:h.val+'"',icon:'📏',type:'waist'}));
+  }
+  if(type==='all'||type==='water'){
+    (S.waterLog||[]).forEach(h=>items.push({date:h.date,title:'Water Tracker',val:h.glasses+' / 8 glasses',icon:'💧',type:'water'}));
+  }
+  if(type==='all'||type==='sleep'){
+    (S.sleepLog||[]).forEach(h=>items.push({date:h.date,title:'Sleep Log',val:h.hours+'h · '+'🌟'.repeat(h.stars||0)||'Not rated',icon:'🌙',type:'sleep'}));
+  }
+  if(!items.length){c.innerHTML='<div class="c" style="text-align:center;color:var(--mu);font-size:.85rem">No history yet. Start logging to see it here.</div>';return;}
+  c.innerHTML=items.map(it=>`
+    <div class="hist-item">
+      <div class="hist-date">${it.icon} ${it.date}</div>
+      <div class="hist-title">${it.title}</div>
+      <div class="hist-val">${it.val}</div>
+    </div>
+  `).join('');
+}
+
+// EFFECTS
+const canvas=document.getElementById('amb');
+const ctx=canvas.getContext('2d');
+let ptcls=[],animId=null,efOn=false;
+function setEffect(type,el){
+  document.querySelectorAll('.ef-chip').forEach(c=>c.classList.remove('act'));
+  el.classList.add('act');S.effect=type;save();
+  document.getElementById('efp').classList.remove('open');
+  type==='none'?stopEffect():startEffect(type);
+}
+function startEffect(type){
+  stopEffect();efOn=true;
+  canvas.width=window.innerWidth;canvas.height=window.innerHeight;
+  canvas.classList.add('on');ptcls=[];
+  for(let i=0;i<28;i++)ptcls.push(mkP(type,true));
+  function loop(){
+    if(!efOn)return;ctx.clearRect(0,0,canvas.width,canvas.height);
+    ptcls.forEach((p,i)=>{
+      p.y+=p.vy;p.x+=p.vx;p.life-=.003;p.rot+=p.rs||0;
+      if(p.life<=0||p.y>canvas.height+20){ptcls[i]=mkP(type,false);return;}
+      ctx.save();ctx.globalAlpha=Math.min(p.life*2,.8);ctx.font=p.sz+'px serif';
+      ctx.translate(p.x,p.y);ctx.rotate(p.rot||0);ctx.fillText(p.e,-p.sz/2,p.sz/2);ctx.restore();
+    });
+    animId=requestAnimationFrame(loop);
+  }loop();
+}
+function mkP(type,rY){
+  const em={sparkles:['✨','⭐','💫','🌟'],butterflies:['🦋','🌸','🌺','🌷'],water:['💧','🫧','💦']};
+  const list=em[type]||em.sparkles;
+  return{x:Math.random()*window.innerWidth,y:rY?Math.random()*window.innerHeight:-20,vy:.4+Math.random()*.8,vx:(Math.random()-.5)*.6,sz:14+Math.random()*16,life:.5+Math.random()*.5,e:list[Math.floor(Math.random()*list.length)],rot:Math.random()*Math.PI*2,rs:(Math.random()-.5)*.04};
+}
+function stopEffect(){efOn=false;canvas.classList.remove('on');if(animId)cancelAnimationFrame(animId);ctx.clearRect(0,0,canvas.width,canvas.height);ptcls=[];}
+window.addEventListener('resize',()=>{if(efOn){canvas.width=window.innerWidth;canvas.height=window.innerHeight;}});
+
+// TOAST
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500);}
+
+// BOOT
+(function(){
+  if(S.name){applyTheme(S.theme||'blushPink');launchApp();}
+  else if(S.theme){applyTheme(S.theme);}
+})();
+</script>
+</body>
+</html>
