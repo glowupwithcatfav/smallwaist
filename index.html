@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0">
-<title>30 Day Ultimate Snatched Waist System</title>
+<title>30 Days Snatched and Fit App</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -184,6 +184,45 @@ p{font-size:.8rem;line-height:1.7;color:var(--tx)}
 .mt8{margin-top:8px}.mt12{margin-top:12px}.mb8{margin-bottom:8px}.mb12{margin-bottom:12px}
 .credit{text-align:center;padding:15px;font-size:.67rem;color:var(--mu);border-top:1px solid var(--br);margin-top:15px}
 #photo-in-1,#photo-in-2,#photo-in-3,#photo-in-4{display:none}
+/* CAT MASCOT — color-syncs to theme */
+.cat-icon{position:relative;width:30px;height:26px;flex-shrink:0}
+.cat-icon .face{position:absolute;bottom:0;left:2px;width:26px;height:20px;background:var(--gr);border-radius:40% 40% 50% 50%}
+.cat-icon .ear{position:absolute;top:-2px;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid var(--a2)}
+.cat-icon .ear.l{left:1px;transform:rotate(-8deg)}
+.cat-icon .ear.r{right:1px;transform:rotate(8deg)}
+.cat-icon .eye{position:absolute;bottom:9px;width:3px;height:3px;background:white;border-radius:50%}
+.cat-icon .eye.l{left:8px}.cat-icon .eye.r{right:8px}
+.cat-icon.big{width:56px;height:48px}
+.cat-icon.big .face{width:48px;height:38px;left:4px}
+.cat-icon.big .ear{border-left-width:11px;border-right-width:11px;border-bottom-width:18px}
+.cat-icon.big .eye{width:5px;height:5px;bottom:16px}
+.cat-icon.big .eye.l{left:14px}.cat-icon.big .eye.r{right:14px}
+/* SIDE NAV — premium vertical layout */
+body.sidenav{padding-left:0}
+#sidenav{position:fixed;top:0;left:0;bottom:0;width:64px;background:var(--gr);z-index:150;display:none;flex-direction:column;align-items:center;padding:14px 0;gap:2px;overflow-y:auto;box-shadow:3px 0 16px rgba(0,0,0,.1)}
+#sidenav::-webkit-scrollbar{display:none}
+.sn-logo{margin-bottom:10px}
+.sn-btn{width:48px;height:48px;border-radius:14px;background:transparent;border:none;color:rgba(255,255,255,.75);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:1.15rem;gap:1px;transition:all .25s;flex-shrink:0}
+.sn-btn span{font-size:.5rem;font-weight:700;letter-spacing:.02em}
+.sn-btn.act{background:rgba(255,255,255,.25);color:white}
+.sn-btn:active{transform:scale(.94)}
+@media(min-width:0px){
+  #sidenav{display:flex}
+  #hdr{padding-left:74px}
+  #cnt{padding-left:75px;padding-right:11px;max-width:none}
+  .hdr-top,#cnt>.sec{max-width:640px;margin-left:auto;margin-right:auto}
+}
+/* HABITS */
+.hab-item{display:flex;align-items:center;gap:11px;padding:12px 0;border-bottom:1px solid var(--br)}
+.hab-item:last-child{border-bottom:none}
+.hab-chk{width:28px;height:28px;border-radius:9px;border:2px solid var(--br);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s;flex-shrink:0;font-size:.85rem}
+.hab-chk.on{background:var(--a);border-color:var(--a);color:white}
+.hab-name{font-weight:600;font-size:.85rem;color:var(--tx);flex:1}
+.hab-del{color:var(--mu);font-size:.9rem;cursor:pointer;padding:4px}
+.hab-add-row{display:flex;gap:7px;margin-top:10px}
+.hab-add-row input{flex:1}
+.backup-row{display:flex;gap:8px;margin-top:6px}
+.backup-row .btn{flex:1}
 </style>
 </head>
 <body>
@@ -213,8 +252,9 @@ p{font-size:.8rem;line-height:1.7;color:var(--tx)}
 
 <!-- ONBOARDING -->
 <div id="ob">
-  <div class="ob-logo float">Snatched Waist</div>
-  <div class="ob-sub">30 Day Ultimate System</div>
+  <div class="float" style="display:flex;justify-content:center;margin-bottom:6px"><div class="cat-icon big"><div class="ear l"></div><div class="ear r"></div><div class="face"></div><div class="eye l"></div><div class="eye r"></div></div></div>
+  <div class="ob-logo">Snatched & Fit</div>
+  <div class="ob-sub">30 Day App</div>
   <div class="ob-dots">
     <div class="ob-dot act" id="od0"></div>
     <div class="ob-dot" id="od1"></div>
@@ -257,28 +297,35 @@ p{font-size:.8rem;line-height:1.7;color:var(--tx)}
   </div>
 </div>
 
+<!-- SIDE NAV -->
+<div id="sidenav">
+  <div class="sn-logo"><div class="cat-icon"><div class="ear l"></div><div class="ear r"></div><div class="face"></div><div class="eye l"></div><div class="eye r"></div></div></div>
+  <button class="sn-btn act" onclick="showSec('home',this)">🏠<span>Home</span></button>
+  <button class="sn-btn" onclick="showSec('setup',this)">⚙️<span>Setup</span></button>
+  <button class="sn-btn" onclick="showSec('workout',this)">💪<span>Workout</span></button>
+  <button class="sn-btn" onclick="showSec('habits',this)">✅<span>Habits</span></button>
+  <button class="sn-btn" onclick="showSec('meals',this)">🥗<span>Meals</span></button>
+  <button class="sn-btn" onclick="showSec('planner',this)">📋<span>Planner</span></button>
+  <button class="sn-btn" onclick="showSec('grocery',this)">🛒<span>Grocery</span></button>
+  <button class="sn-btn" onclick="showSec('trackers',this)">💧<span>Trackers</span></button>
+  <button class="sn-btn" onclick="showSec('waist',this)">📏<span>Waist</span></button>
+  <button class="sn-btn" onclick="showSec('progress',this)">📸<span>Photos</span></button>
+  <button class="sn-btn" onclick="showSec('affirmations',this)">🌸<span>Affirm</span></button>
+  <button class="sn-btn" onclick="showSec('history',this)">🕘<span>History</span></button>
+</div>
+
 <!-- HEADER -->
 <div id="hdr">
   <div class="hdr-top">
-    <div class="app-name">Snatched Waist<small id="hnm"></small></div>
+    <div style="display:flex;align-items:center;gap:9px">
+      <div class="cat-icon"><div class="ear l"></div><div class="ear r"></div><div class="face"></div><div class="eye l"></div><div class="eye r"></div></div>
+      <div class="app-name">Snatched & Fit<small id="hnm"></small></div>
+    </div>
     <div class="hdr-r">
       <div class="streak-b" id="strkb">🔥 0 days</div>
       <button class="th-btn" onclick="document.getElementById('thp').classList.add('open')">🎨</button>
       <button class="th-btn" onclick="document.getElementById('efp').classList.add('open')">✨</button>
     </div>
-  </div>
-  <div class="nav-sc">
-    <button class="nb act" onclick="showSec('home',this)">🏠 Home</button>
-    <button class="nb" onclick="showSec('setup',this)">⚙️ My Setup</button>
-    <button class="nb" onclick="showSec('workout',this)">💪 Workouts</button>
-    <button class="nb" onclick="showSec('meals',this)">🥗 Meal Plans</button>
-    <button class="nb" onclick="showSec('planner',this)">📋 My Planner</button>
-    <button class="nb" onclick="showSec('grocery',this)">🛒 Grocery</button>
-    <button class="nb" onclick="showSec('trackers',this)">💧 Trackers</button>
-    <button class="nb" onclick="showSec('waist',this)">📏 Waist Log</button>
-    <button class="nb" onclick="showSec('progress',this)">📸 Progress</button>
-    <button class="nb" onclick="showSec('affirmations',this)">🌸 Affirmations</button>
-    <button class="nb" onclick="showSec('history',this)">📋 History</button>
   </div>
 </div>
 
@@ -317,6 +364,7 @@ p{font-size:.8rem;line-height:1.7;color:var(--tx)}
     <div class="st">Quick Actions</div>
     <div style="display:flex;gap:6px;flex-wrap:wrap">
       <button class="btn btn-s" onclick="showSec('workout',null)">💪 Today's Workout</button>
+      <button class="btn btn-s btn-o" onclick="showSec('habits',null)">✅ Today's Habits</button>
       <button class="btn btn-s btn-o" onclick="showSec('trackers',null)">💧 Log Water</button>
       <button class="btn btn-s btn-o" onclick="showSec('waist',null)">📏 Log Waist</button>
       <button class="btn btn-s btn-o" onclick="showSec('affirmations',null)">🌸 Affirmations</button>
@@ -351,6 +399,40 @@ p{font-size:.8rem;line-height:1.7;color:var(--tx)}
     <div class="st">Color Theme</div>
     <div class="th-grid" id="setup-th"></div>
   </div>
+  <div class="c">
+    <div class="st">Backup & Restore</div>
+    <div style="font-size:.75rem;color:var(--mu);line-height:1.5;margin-bottom:8px">Save a backup file of all your progress. If you switch phones, upload that same file here to get everything back — workouts, habits, waist log, and more.</div>
+    <div class="backup-row">
+      <button class="btn btn-o" onclick="exportBackup()">⬇ Backup My Data</button>
+      <button class="btn" onclick="document.getElementById('restore-file').click()">⬆ Restore Data</button>
+    </div>
+    <input type="file" id="restore-file" accept="application/json" style="display:none" onchange="importBackup(this)">
+  </div>
+  <div class="credit">© CatFav · Catrin Favour · All rights reserved</div>
+</div>
+
+<!-- HABITS -->
+<div class="sec" id="sec-habits">
+  <div class="pt">Daily Habits</div>
+  <div class="ps">The small things you repeat are what change your body.</div>
+  <div class="ca">
+    <div style="color:white;text-align:center">
+      <div style="font-size:1.5rem" class="float">🔥</div>
+      <div style="font-family:var(--sc);font-size:1.7rem;margin:2px 0" id="hab-streak-big">0</div>
+      <div style="opacity:.9;font-size:.76rem;letter-spacing:.04em;text-transform:uppercase">Day Habit Streak</div>
+    </div>
+  </div>
+  <div class="c">
+    <div class="fxb mb8"><div class="st" style="margin-bottom:0">Today's Checklist</div><div style="font-size:.72rem;color:var(--mu)" id="hab-pct">0 / 0 done</div></div>
+    <div class="pb"><div class="pf" id="hab-bar" style="width:0%"></div></div>
+    <div id="hab-list" style="margin-top:6px"></div>
+    <div class="hab-add-row">
+      <input class="inp" id="hab-new" placeholder="Add a habit (e.g. 10 min walk)">
+      <button class="btn btn-s" onclick="addHabit()">Add</button>
+    </div>
+    <div style="font-size:.68rem;color:var(--mu);margin-top:8px;line-height:1.5">These are your most important habits — the ones proven to actually move the needle on results, not busywork. Keep the list short and real.</div>
+  </div>
+  <button class="btn btn-f" onclick="saveHabitDay()">Save Today's Habits ✓</button>
   <div class="credit">© CatFav · Catrin Favour · All rights reserved</div>
 </div>
 
@@ -522,6 +604,7 @@ p{font-size:.8rem;line-height:1.7;color:var(--tx)}
   <div class="snav">
     <div class="stab act" onclick="showHist('all',this)">All</div>
     <div class="stab" onclick="showHist('workout',this)">Workouts</div>
+    <div class="stab" onclick="showHist('habit',this)">Habits</div>
     <div class="stab" onclick="showHist('waist',this)">Waist</div>
     <div class="stab" onclick="showHist('water',this)">Water</div>
     <div class="stab" onclick="showHist('sleep',this)">Sleep</div>
@@ -598,6 +681,10 @@ function finishOb(){
   S.effect=S.effect||'none';
   S.mealEdits=S.mealEdits||{};
   S.woChecks=S.woChecks||{};
+  S.habits=S.habits||DEFAULT_HABITS.slice();
+  S.habitChecks=S.habitChecks||{};
+  S.habitStreak=S.habitStreak||0;
+  S.habitLog=S.habitLog||[];
   save();
   const ob=document.getElementById('ob');
   ob.style.transition='opacity .5s';ob.style.opacity='0';
@@ -612,13 +699,14 @@ function launchApp(){
 // SECTIONS
 function showSec(id,btn){
   document.querySelectorAll('.sec').forEach(s=>s.classList.remove('act'));
-  document.querySelectorAll('.nb').forEach(b=>b.classList.remove('act'));
+  document.querySelectorAll('.sn-btn').forEach(b=>b.classList.remove('act'));
   document.getElementById('sec-'+id).classList.add('act');
   if(btn) btn.classList.add('act');
-  else document.querySelectorAll('.nb').forEach(b=>{if(b.getAttribute('onclick')&&b.getAttribute('onclick').includes("'"+id+"'"))b.classList.add('act');});
+  else document.querySelectorAll('.sn-btn').forEach(b=>{if(b.getAttribute('onclick')&&b.getAttribute('onclick').includes("'"+id+"'"))b.classList.add('act');});
   window.scrollTo(0,0);
   if(id==='history') showHist('all',document.querySelector('#sec-history .stab'));
   if(id==='affirmations'){buildAffirmations();buildAffList();}
+  if(id==='habits') buildHabits();
 }
 
 // DATA
@@ -686,6 +774,15 @@ const AFFIRMATIONS = [
   'I am sculpting the body I deserve.',
   'Every workout brings me one step closer.',
   'I am proud of myself for not giving up.',
+];
+
+// HABITS — the ones that actually move the needle, not busywork
+const DEFAULT_HABITS = [
+  'Drink 8 glasses of water',
+  'Sleep 7+ hours',
+  'No late-night snacking',
+  '10 minute walk or stretch',
+  'No skipped meals'
 ];
 
 // WORKOUT DATA — Structured 4 weeks
@@ -940,11 +1037,104 @@ const GROCERY = {
 // INIT
 function initApp(){
   if(S.theme) applyTheme(S.theme);
+  if(!S.habits)S.habits=DEFAULT_HABITS.slice();
+  if(!S.habitChecks)S.habitChecks={};
+  if(!S.habitStreak)S.habitStreak=0;
+  if(!S.habitLog)S.habitLog=[];
   buildThemeChips();buildSetupTh();
   loadSetup();updateHome();buildWorkouts();buildMeals();
   buildPlanner();buildGrocery();buildTrackers();buildWaistHistory();
   buildAffirmations();buildAffList();updateStats();loadPhotos();
+  buildHabits();
   if(S.effect&&S.effect!=='none') startEffect(S.effect);
+}
+
+// HABITS
+function todayKey(){return new Date().toISOString().slice(0,10);}
+function buildHabits(){
+  const key=todayKey();
+  if(!S.habitChecks[key])S.habitChecks[key]={};
+  const checks=S.habitChecks[key];
+  const total=S.habits.length;
+  const done=S.habits.filter((h,i)=>checks[i]).length;
+  document.getElementById('hab-list').innerHTML=S.habits.map((h,i)=>`
+    <div class="hab-item">
+      <div class="hab-chk${checks[i]?' on':''}" onclick="togHabit(${i})">${checks[i]?'✓':''}</div>
+      <div class="hab-name">${h}</div>
+      <div class="hab-del" onclick="removeHabit(${i})">✕</div>
+    </div>
+  `).join('');
+  document.getElementById('hab-pct').textContent=done+' / '+total+' done';
+  document.getElementById('hab-bar').style.width=(total?done/total*100:0)+'%';
+  document.getElementById('hab-streak-big').textContent=S.habitStreak||0;
+}
+function togHabit(i){
+  const key=todayKey();
+  if(!S.habitChecks[key])S.habitChecks[key]={};
+  S.habitChecks[key][i]=!S.habitChecks[key][i];
+  save();buildHabits();
+}
+function addHabit(){
+  const v=document.getElementById('hab-new').value.trim();
+  if(!v)return;
+  S.habits.push(v);
+  document.getElementById('hab-new').value='';
+  save();buildHabits();
+  toast('Habit added ✓');
+}
+function removeHabit(i){
+  S.habits.splice(i,1);
+  save();buildHabits();
+}
+function saveHabitDay(){
+  const key=todayKey();
+  const checks=S.habitChecks[key]||{};
+  const total=S.habits.length;
+  const done=S.habits.filter((h,i)=>checks[i]).length;
+  const today=new Date().toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
+  if(!S.habitLog)S.habitLog=[];
+  if(!S.habitLog.some(l=>l.date===today)){
+    S.habitLog.unshift({date:today,done,total});
+    if(total>0&&done===total){S.habitStreak=(S.habitStreak||0)+1;}
+    else if(total>0&&done===0){S.habitStreak=0;}
+  }
+  save();buildHabits();updateHome();
+  toast('Today\'s habits saved! 🔥');
+}
+
+// BACKUP & RESTORE
+function exportBackup(){
+  const data={state:S,photos:{}};
+  ['ph1','ph2','ph3','ph4'].forEach(k=>{
+    const v=localStorage.getItem('sw2-photo-'+k);
+    if(v)data.photos[k]=v;
+  });
+  const blob=new Blob([JSON.stringify(data)],{type:'application/json'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;
+  a.download=(S.name||'my')+'-snatched-fit-backup.json';
+  document.body.appendChild(a);a.click();document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+  toast('Backup file downloaded ⬇');
+}
+function importBackup(input){
+  const file=input.files[0];if(!file)return;
+  const reader=new FileReader();
+  reader.onload=e=>{
+    try{
+      const data=JSON.parse(e.target.result);
+      if(!data.state){toast('That file could not be read');return;}
+      S=data.state;
+      save();
+      if(data.photos){
+        Object.entries(data.photos).forEach(([k,v])=>{try{localStorage.setItem('sw2-photo-'+k,v);}catch(err){}});
+      }
+      toast('Data restored! Reloading...');
+      setTimeout(()=>location.reload(),1200);
+    }catch(err){toast('That file could not be read');}
+  };
+  reader.readAsText(file);
 }
 
 function updateHome(){
@@ -1275,6 +1465,9 @@ function showHist(type,btn){
   let items=[];
   if(type==='all'||type==='workout'){
     (S.woHistory||[]).forEach(h=>items.push({date:h.date,title:'Workout Complete',val:h.title,icon:'💪',type:'workout'}));
+  }
+  if(type==='all'||type==='habit'){
+    (S.habitLog||[]).forEach(h=>items.push({date:h.date,title:'Habits Checked',val:h.done+' / '+h.total+' done',icon:'✅',type:'habit'}));
   }
   if(type==='all'||type==='waist'){
     (S.waistLog||[]).forEach(h=>items.push({date:h.date,title:'Waist Logged',val:h.val+'"',icon:'📏',type:'waist'}));
